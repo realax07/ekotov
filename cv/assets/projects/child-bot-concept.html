@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>child_bot — концепция</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: radial-gradient(1200px 600px at 70% 20%, #1a2340 0%, #0b1020 55%, #070b18 100%);
+    min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 40px; }
+  .wrap { display: flex; gap: 70px; align-items: center; }
+  /* Телефон */
+  .phone { width: 360px; height: 700px; background: #10131c; border-radius: 40px;
+    border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+    overflow: hidden; display: flex; flex-direction: column; }
+  .tg-head { background: #172033; padding: 14px 16px; display: flex; align-items: center; gap: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.05); }
+  .ava { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #4f5bd5, #96489e);
+    display: flex; align-items: center; justify-content: center; font-size: 20px; }
+  .tg-head .n { color: #fff; font-size: 15px; font-weight: 600; }
+  .tg-head .s { color: rgba(255,255,255,0.4); font-size: 12px; }
+  .chat { flex: 1; padding: 16px 14px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
+  .m { max-width: 82%; padding: 10px 13px; border-radius: 16px; font-size: 13.5px; line-height: 1.45; }
+  .bot { background: #1e2740; color: #dfe6f5; border-bottom-left-radius: 6px; align-self: flex-start; }
+  .usr { background: #2b5278; color: #eaf2ff; border-bottom-right-radius: 6px; align-self: flex-end; }
+  .time { display: block; margin-top: 5px; font-size: 10px; color: rgba(255,255,255,0.35); text-align: right; }
+  .card { background: #1e2740; border-radius: 16px; padding: 13px 15px; align-self: flex-start; width: 86%; border-bottom-left-radius: 6px; }
+  .card .t { color: #fff; font-size: 12.5px; font-weight: 600; margin-bottom: 10px; }
+  .bars { display: flex; align-items: flex-end; gap: 7px; height: 74px; }
+  .bar { flex: 1; background: #3b4a75; border-radius: 4px 4px 2px 2px; }
+  .bar.hot { background: linear-gradient(180deg, #7c8cff, #4f5bd5); }
+  .bar-labels { display: flex; gap: 7px; margin-top: 6px; }
+  .bar-labels span { flex: 1; text-align: center; font-size: 9.5px; color: rgba(255,255,255,0.35); }
+  .inp { background: #172033; padding: 12px 14px; border-top: 1px solid rgba(255,255,255,0.05);
+    color: rgba(255,255,255,0.35); font-size: 13px; }
+  /* Правая колонка */
+  .side { max-width: 420px; }
+  .kicker { color: #7c8cff; font-size: 13px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 600; }
+  h1 { color: #fff; font-size: 42px; font-weight: 700; line-height: 1.15; margin: 14px 0 18px; letter-spacing: -0.5px; }
+  .lead { color: rgba(230,236,250,0.65); font-size: 16px; line-height: 1.55; margin-bottom: 34px; }
+  .f { display: flex; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(255,255,255,0.07); }
+  .f .i { font-size: 22px; }
+  .f .t { color: #fff; font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+  .f .d { color: rgba(230,236,250,0.55); font-size: 13.5px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="phone">
+    <div class="tg-head">
+      <div class="ava">🌙</div>
+      <div><div class="n">child_bot · Дневник сна</div><div class="s">bot</div></div>
+    </div>
+    <div class="chat">
+      <div class="m bot">Доброе утро! Как прошла ночь? 😴<span class="time">07:30</span></div>
+      <div class="m usr">Не очень — просыпались дважды, в 1:20 и 5:40. Уснул в 21:40, встали в 7:10<span class="time">07:32</span></div>
+      <div class="m bot">Записал 📝 Ночь 12.11: 2 пробуждения, сон 8ч 40м — на 25 минут больше среднего за неделю.<span class="time">07:32</span></div>
+      <div class="card">
+        <div class="t">Сон за неделю, ч/ночь</div>
+        <div class="bars">
+          <div class="bar" style="height:58%"></div>
+          <div class="bar" style="height:66%"></div>
+          <div class="bar hot" style="height:84%"></div>
+          <div class="bar" style="height:52%"></div>
+          <div class="bar" style="height:71%"></div>
+          <div class="bar" style="height:63%"></div>
+          <div class="bar hot" style="height:78%"></div>
+        </div>
+        <div class="bar-labels"><span>ср</span><span>чт</span><span>пт</span><span>сб</span><span>вс</span><span>пн</span><span>вт</span></div>
+      </div>
+      <div class="m bot">Вечером напомню про ритуал в 21:15 — отставание вчера было 25 минут 💤<span class="time">07:32</span></div>
+    </div>
+    <div class="inp">Сообщение…</div>
+  </div>
+  <div class="side">
+    <div class="kicker">child_bot · концепция</div>
+    <h1>Дневник сна ребёнка —<br>в Telegram, без таблиц.</h1>
+    <div class="lead">Разговор вместо форм: родитель отвечает парой фраз — бот сам структурирует ночь, ведёт тренды и подсказывает, что менять в ритуалах.</div>
+    <div class="f"><div class="i">💬</div><div><div class="t">Вечерний и утренний опрос</div><div class="d">Диалогом, в два сообщения — без форм и кнопок-лабиринтов</div></div></div>
+    <div class="f"><div class="i">📈</div><div><div class="t">Тренды и инсайты</div><div class="d">Сон, пробуждения, ритуалы — недельные срезы и аномалии</div></div></div>
+    <div class="f"><div class="i">🔔</div><div><div class="t">Мягкие напоминания</div><div class="d">Ритуалы и отбой — с учётом фактического режима семьи</div></div></div>
+    <div class="f"><div class="i">🤖</div><div><div class="t">Разработан агентами</div><div class="d">От БА до деплоя — мультиагентной фабрикой под флоу-контролем</div></div></div>
+  </div>
+</div>
+</body>
+</html>

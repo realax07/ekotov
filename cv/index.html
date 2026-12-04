@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Егор Котов — Head of Engineering</title>
+<meta name="description" content="Егор Котов — Head of Engineering: 18 лет в ИТ, инженерная функция трайба автокредитования в Сбере, AI-трансформация разработки, мультиагентная фабрика MVP и AI-менторинг команд.">
+<meta property="og:title" content="Егор Котов — Head of Engineering">
+<meta property="og:description" content="Engineering-лидер, 18 лет в ИТ. AI-трансформация разработки, мультиагентная фабрика MVP, AI-менторинг.">
+<meta property="og:image" content="assets/egor.webp">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%23000000'%2F%3E%3Ctext%20x%3D'32'%20y%3D'43'%20font-family%3D'Helvetica%2C%20Arial%2C%20sans-serif'%20font-size%3D'26'%20font-weight%3D'600'%20fill%3D'%23ffffff'%20text-anchor%3D'middle'%3EЕК%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>
+  /* Токены из wd-scan: apple.com (foundations.md, parts/buttons.md, parts/links.md) + .theme-dark */
+  :root {
+    --glyph: #1d1d1f;
+    --glyph-secondary: rgba(0, 0, 0, 0.72);
+    --glyph-tertiary: rgba(0, 0, 0, 0.48);
+    --glyph-inv: rgba(255, 255, 255, 0.8);
+    --fill: #ffffff;
+    --fill-tertiary: #f5f5f7;
+    --fill-blue: #0071e3;
+    --link: #0066cc;
+    --link-dark: #2997ff;
+    --hairline: rgba(0, 0, 0, 0.04);
+    --tile-bg: #272729;
+    --hero-bg: #000000;
+    --ease: cubic-bezier(0.4, 0, 0.6, 1);
+    --card-shadow: rgba(0, 0, 0, 0.22) 3px 5px 30px 0px;
+    --font-display: 'SF Pro Display', 'SF Pro Icons', 'Helvetica Neue', 'Helvetica', 'Arial', system-ui, sans-serif;
+    --font-text: 'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', 'Helvetica', 'Arial', system-ui, sans-serif;
+  }
+  html[data-theme="dark"] {
+    --glyph: #f5f5f7;
+    --glyph-secondary: rgba(255, 255, 255, 0.72);
+    --glyph-tertiary: rgba(255, 255, 255, 0.48);
+    --fill: #000000;
+    --fill-tertiary: #161617;
+    --hairline: rgba(255, 255, 255, 0.12);
+    --tile-bg: #1d1d1f;
+    --link: #2997ff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-text); color: var(--glyph); background: var(--fill); -webkit-font-smoothing: antialiased;
+    transition: background-color 0.4s ease, color 0.4s ease; }
+
+  /* Навигация: стекло */
+  nav { position: sticky; top: 0; z-index: 100; height: 48px;
+    background: rgba(0, 0, 0, 0.8);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px); }
+  .nav-inner { max-width: 1024px; margin: 0 auto; height: 48px; display: flex; align-items: center; justify-content: space-between; padding: 0 22px; }
+  .nav-logo { color: #fff; font-size: 17px; font-weight: 600; text-decoration: none; font-family: var(--font-display); }
+  .nav-links { display: flex; gap: 34px; }
+  .nav-links a { color: rgba(255,255,255,0.8); font-size: 12px; line-height: 16px; font-weight: 400; letter-spacing: -0.12px; text-decoration: none; transition: color 0.32s var(--ease); }
+  .nav-links a:hover { color: #fff; }
+  .theme-toggle { background: none; border: 0; cursor: pointer; color: rgba(255,255,255,0.8); font-size: 16px; line-height: 1; padding: 6px; border-radius: 50%; transition: color 0.32s var(--ease), transform 0.24s var(--ease); }
+  .theme-toggle:hover { color: #fff; transform: scale(1.08); }
+  .burger { display: none; background: none; border: 0; cursor: pointer; }
+  .burger span { display: block; width: 18px; height: 1px; background: #fff; margin: 4px 0; }
+
+  section { padding: 110px 22px; }
+  .container { max-width: 980px; margin: 0 auto; }
+
+  /* Типографика (замеры scan) */
+  .display { font-family: var(--font-display); font-size: 56px; font-weight: 600; line-height: 60px; letter-spacing: -0.28px; }
+  .h-section { font-family: var(--font-display); font-size: 40px; font-weight: 600; line-height: 44px; }
+  .tile-h { font-family: var(--font-display); font-size: 28px; font-weight: 400; line-height: 32px; letter-spacing: 0.196px; }
+  .card-title { font-family: var(--font-display); font-size: 21px; font-weight: 700; line-height: 25px; letter-spacing: 0.231px; }
+  .sub-21 { font-family: var(--font-display); font-size: 21px; font-weight: 400; line-height: 25px; letter-spacing: 0.231px; }
+  .body { font-size: 17px; font-weight: 400; line-height: 1.47; letter-spacing: -0.374px; color: var(--glyph-secondary); }
+  .caption { font-size: 14px; font-weight: 400; line-height: 18px; letter-spacing: -0.224px; color: var(--glyph-tertiary); }
+
+  /* Кнопки: pill 980px (parts/buttons.md) */
+  .cta-lg { display: inline-block; border-radius: 980px; font-size: 17px; line-height: 20px; font-weight: 400; padding: 11px 21px; text-decoration: none; }
+  .btn-blue { background: var(--fill-blue); color: #fff; border: 1px solid rgba(0,0,0,0); transition: background-color 0.24s var(--ease), transform 0.24s var(--ease); }
+  .btn-blue:hover { background: #0077ed; }
+  .btn-blue:active { transform: scale(0.97); }
+  .btn-ghost-w { background: rgba(0,0,0,0); color: #fff; border: 1px solid #fff; transition: background-color 0.24s var(--ease), transform 0.24s var(--ease); }
+  .btn-ghost-w:hover { background: rgba(255,255,255,0.12); }
+  .btn-ghost-w:active { transform: scale(0.97); }
+
+  [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s var(--ease); }
+  [data-reveal].in { opacity: 1; transform: none; }
+
+  /* ---------- Хиро: черный + портрет ---------- */
+  .hero { background: var(--hero-bg); color: #fff; text-align: left; padding: 110px 22px 0; position: relative; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; left: 64%; top: 34%; width: 780px; height: 560px; transform: translate(-50%, -50%);
+    background: radial-gradient(closest-side, rgba(41, 151, 255, 0.14), rgba(41, 151, 255, 0) 70%);
+    pointer-events: none; }
+  .hero-grid { max-width: 1120px; margin: 0 auto; position: relative;
+    display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: end; }
+  .hero-copy { padding: 30px 0 90px; }
+  .hero-photo { align-self: end; text-align: center; }
+  .hero-photo img { display: block; width: 100%; max-width: 460px; margin: 0 auto; height: auto; }
+  .hero .eyebrow { font-size: 17px; font-weight: 400; color: var(--glyph-inv); letter-spacing: -0.374px; margin-bottom: 14px; }
+  .hero .display { font-size: 48px; line-height: 52px; }
+  .grad { background: linear-gradient(92deg, #2997ff 0%, #7b81ef 55%, #e7c9ff 100%);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
+  .hero .sub { max-width: 520px; margin: 22px 0 0; color: var(--glyph-inv); }
+  .hero .cta { margin-top: 44px; display: flex; gap: 16px; flex-wrap: wrap; }
+  .hero .meta { margin-top: 56px; font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: rgba(255,255,255,0.48); }
+  .staged > * { opacity: 0; transform: translateY(18px); animation: rise 0.7s var(--ease) forwards; }
+  .staged > *:nth-child(1) { animation-delay: 0.05s; }
+  .staged > *:nth-child(2) { animation-delay: 0.18s; }
+  .staged > *:nth-child(3) { animation-delay: 0.32s; }
+  .staged > *:nth-child(4) { animation-delay: 0.46s; }
+  .staged > *:nth-child(5) { animation-delay: 0.60s; }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+
+  /* ---------- О себе ---------- */
+  .about { background: var(--fill-tertiary); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px; margin-top: 70px; }
+  .about p.body { max-width: 700px; margin-top: 34px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 40px; }
+  .chip { font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: var(--glyph-secondary);
+    background: var(--fill); border-radius: 980px; padding: 8px 16px; }
+
+  /* ---------- Опыт: тезисы ---------- */
+  .exp { background: var(--fill); }
+  .timeline { margin-top: 60px; }
+  .job { display: grid; grid-template-columns: 250px 1fr; gap: 30px; padding: 28px 0; border-bottom: 1px solid var(--hairline);
+    transition: background-color 0.24s var(--ease); }
+  .job:hover { background: var(--fill-tertiary); }
+  .job .idx { font-variant-numeric: tabular-nums; font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: var(--glyph-tertiary); margin-bottom: 10px; }
+  .job .desc { font-size: 17px; line-height: 1.47; letter-spacing: -0.374px; color: var(--glyph-secondary); }
+  .exp .footnote { margin-top: 26px; font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: var(--glyph-tertiary); }
+
+  /* ---------- Проекты ---------- */
+  .projects { background: var(--fill); }
+  .proj-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 60px; }
+  .proj { background: var(--fill-tertiary); border-radius: 12px; padding: 20px 20px 28px; display: flex; flex-direction: column; }
+  .proj .shot { border-radius: 8px; overflow: hidden; box-shadow: var(--card-shadow); }
+  .proj .shot img { display: block; width: 100%; height: auto; }
+  .proj .card-title { margin-top: 24px; }
+  .proj p { font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: var(--glyph-secondary); margin-top: 10px; flex: 1; }
+  .proj .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .proj .tag { font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: var(--glyph-secondary); background: var(--fill); border-radius: 980px; padding: 4px 12px; }
+  .proj .lnk { display: inline-block; margin-top: 16px; font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: var(--link); text-decoration: none; }
+  .proj .lnk:hover { text-decoration: underline; }
+  .proj-wide { grid-column: span 2; }
+
+  /* ---------- Менторинг ---------- */
+  .mentoring { background: var(--hero-bg); color: #fff; }
+  .mentoring .h-section { color: #fff; }
+  .mentor-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 60px; }
+  .mentor-tile { background: var(--tile-bg); border-radius: 12px; padding: 40px 32px; display: flex; flex-direction: column; }
+  .mentor-tile .who { font-family: var(--font-display); font-size: 28px; font-weight: 400; line-height: 32px; letter-spacing: 0.196px; color: #fff; }
+  .mentor-tile .for { font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: rgba(255,255,255,0.48); margin-top: 8px; }
+  .mentor-tile p { font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: rgba(255,255,255,0.8); margin-top: 20px; flex: 1; }
+  .mentor-tile .glyph { font-size: 34px; margin-bottom: 24px; line-height: 1; }
+  .mentor-cta { text-align: center; margin-top: 56px; }
+  .mentor-note { text-align: center; margin-top: 22px; font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: rgba(255,255,255,0.48); }
+
+
+  /* ---------- Экспертиза: бенто ---------- */
+  .expert { background: var(--hero-bg); color: #fff; }
+  .expert .h-section { color: #fff; }
+  .bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 60px; }
+  .tile { background: var(--tile-bg); border-radius: 12px; padding: 40px 32px; display: flex; flex-direction: column; }
+  .tile .tile-h { color: #fff; }
+  .tile p { font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: rgba(255,255,255,0.8); margin-top: 16px; flex: 1; }
+  .tile .glyph { font-size: 40px; margin-bottom: 24px; line-height: 1; }
+  .tile-wide { grid-column: span 2; }
+  .steps { list-style: none; margin-top: 22px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .steps li { background: rgba(255,255,255,0.06); border-radius: 8px; padding: 14px 16px; font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: rgba(255,255,255,0.8); }
+  .steps .n { display: block; font-size: 17px; font-weight: 600; font-family: var(--font-display); color: var(--link-dark); margin-bottom: 6px; }
+  .tile a { color: var(--link-dark); font-size: 14px; line-height: 18px; letter-spacing: -0.224px; text-decoration: none; margin-top: 18px; }
+  .tile a:hover { text-decoration: underline; }
+
+  /* ---------- Контакты ---------- */
+  .contact { background: var(--fill-tertiary); text-align: center; }
+  .contact .h-section { margin-bottom: 14px; }
+  .contact .lead { max-width: 560px; margin: 0 auto; }
+  .status { display: inline-flex; align-items: center; gap: 8px; margin-top: 26px;
+    font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: var(--glyph-secondary);
+    background: var(--fill); border-radius: 980px; padding: 8px 16px; }
+  .status .dot { width: 8px; height: 8px; border-radius: 50%; background: #34c759; }
+  .contact-rows { max-width: 480px; margin: 50px auto 0; text-align: left; }
+  .contact-row { display: flex; justify-content: space-between; align-items: center; padding: 18px 4px; border-bottom: 1px solid var(--hairline); text-decoration: none; }
+  .contact-row:last-child { border-bottom: 0; }
+  .contact-row .k { font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: var(--glyph-secondary); }
+  .contact-row .v { font-size: 17px; font-weight: 600; letter-spacing: -0.374px; color: var(--glyph); }
+  .contact .cta { margin-top: 50px; }
+
+  /* ---------- Футер-директория ---------- */
+  footer { background: var(--fill-tertiary); padding: 0 22px 40px; }
+  footer .container { border-top: 1px solid var(--hairline); padding-top: 34px; }
+  .foot-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+  .foot-cols h4 { font-size: 12px; line-height: 16px; letter-spacing: -0.12px; font-weight: 600; color: var(--glyph); margin-bottom: 12px; }
+  .foot-cols a { display: block; font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: var(--glyph-secondary); text-decoration: none; padding: 4px 0; }
+  .foot-cols a:hover { text-decoration: underline; }
+  .foot-legal { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--hairline); font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: var(--glyph-tertiary); }
+
+  @media (max-width: 768px) {
+    section { padding: 80px 22px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 0; }
+    .hero-copy { text-align: center; padding: 20px 0 0; }
+    .hero .sub { margin-left: auto; margin-right: auto; }
+    .hero .cta { justify-content: center; }
+    .hero .display { font-size: 40px; line-height: 44px; }
+    .hero-photo { margin-top: 30px; }
+    .hero-photo img { max-width: 340px; }
+    .h-section { font-size: 32px; line-height: 36px; }
+    .nav-links { display: none; }
+    .burger { display: block; }
+    .stats { grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 50px; }
+    .job { grid-template-columns: 1fr; gap: 10px; padding: 26px 0; }
+    .proj-grid { grid-template-columns: 1fr; }
+    .proj-wide { grid-column: span 1; }
+    .mentor-grid { grid-template-columns: 1fr; }
+    .bento { grid-template-columns: 1fr; }
+    .tile-wide { grid-column: span 1; }
+    .steps { grid-template-columns: repeat(2, 1fr); }
+    .foot-cols { grid-template-columns: 1fr; }
+    .tile { min-height: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    [data-reveal] { opacity: 1; transform: none; transition: none; }
+    .staged > * { opacity: 1; transform: none; animation: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="#top">ЕК</a>
+    <div class="nav-links">
+      <a href="#about">О себе</a>
+      <a href="#exp">Опыт</a>
+      <a href="#projects">Проекты</a>
+      <a href="#mentoring">Менторинг</a>
+      <a href="#contact">Контакты</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <button class="theme-toggle" id="themeToggle" aria-label="Тема">◐</button>
+      <button class="burger" aria-label="Меню"><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="hero-grid staged">
+    <div class="hero-copy">
+      <div class="eyebrow">Егор Игоревич Котов</div>
+      <h1 class="display">Инженерная культура<br>как <span class="grad">конкурентное преимущество</span>.</h1>
+      <p class="sub sub-21">Engineering-лидер, 18&nbsp;лет в&nbsp;ИТ. Руковожу инженерной функцией трайба автокредитования в&nbsp;Сбере — 15&nbsp;команд, 100&nbsp;человек — и&nbsp;её переходом на&nbsp;разработку с&nbsp;AI-агентами.</p>
+      <div class="cta">
+        <a class="cta-lg btn-blue" href="#contact">Связаться</a>
+        <a class="cta-lg btn-ghost-w" href="#exp">Опыт ›</a>
+      </div>
+      <div class="meta">Москва · Remote · Готов к обсуждению возможностей</div>
+    </div>
+    <div class="hero-photo"><img src="assets/egor.webp" alt="Егор Котов — выступление"></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <h2 class="h-section" data-reveal>О себе.</h2>
+    <p class="body" data-reveal>Совмещаю управление большой инженерной организацией с&nbsp;личной инженерной практикой: мультиагентную фабрику разработки я&nbsp;спроектировал и&nbsp;написал сам — она генерирует MVP продуктов и&nbsp;развивает их без отдельной команды. Сначала собираю работающее решение сам, затем масштабирую его на&nbsp;команды. Управляю по&nbsp;метрикам, учу людей работать с&nbsp;AI и&nbsp;провожу изменения без прямого подчинения.</p>
+    <div class="stats" data-reveal>
+      <div>
+        <div class="display" data-count="50" data-suffix="%">+50%</div>
+        <div class="caption">функционала при той же стоимости — SDD и&nbsp;harness для агентов</div>
+      </div>
+      <div>
+        <div class="display" data-count="32" data-suffix="%">−32%</div>
+        <div class="caption">Lead Time — ускорение доставки сервисов</div>
+      </div>
+      <div>
+        <div class="display">×1,9</div>
+        <div class="caption">частота релизов, 100% автоматизированных деплоев</div>
+      </div>
+      <div>
+        <div class="display">20 000+</div>
+        <div class="caption">сотрудников охватывают инженерные метрики, принятые как целевые для банка</div>
+      </div>
+    </div>
+    <div class="chips" data-reveal>
+      <span class="chip">Управление разработкой</span>
+      <span class="chip">Техническая стратегия</span>
+      <span class="chip">SDLC</span>
+      <span class="chip">System Design</span>
+      <span class="chip">DevOps</span>
+      <span class="chip">CI/CD</span>
+      <span class="chip">Инженерные метрики</span>
+      <span class="chip">AI-агенты</span>
+      <span class="chip">SDD</span>
+      <span class="chip">SRE</span>
+    </div>
+  </div>
+</section>
+
+<section class="exp" id="exp">
+  <div class="container">
+    <h2 class="h-section" data-reveal>Опыт.</h2>
+    <div class="timeline">
+      <div class="job" data-reveal>
+        <div>
+          <div class="idx">2023 — сейчас</div>
+          <div class="card-title">Сбер</div>
+          <div class="role">Head of Engineering</div>
+        </div>
+        <div class="desc">AI-трансформация инженерной функции: 15&nbsp;команд, 100&nbsp;человек. Функционал +50% при той же стоимости, Lead Time −32%, частота релизов ×1,9.</div>
+      </div>
+      <div class="job" data-reveal>
+        <div>
+          <div class="idx">2022 — 2023</div>
+          <div class="card-title">Банк ДОМ.РФ</div>
+        </div>
+        <div class="desc">Вёл гильдию качества банка — 100+ человек, менял инженерные практики всей разработки.</div>
+      </div>
+      <div class="job" data-reveal>
+        <div>
+          <div class="idx">2021 — 2022</div>
+          <div class="card-title">CMA Small Systems AB</div>
+        </div>
+        <div class="desc">Выстроил качество и автоматизацию в международных проектах: E2E-цикл менее 20&nbsp;минут.</div>
+      </div>
+      <div class="job" data-reveal>
+        <div>
+          <div class="idx">2019 — 2020</div>
+          <div class="card-title">Брокеркредитсервис</div>
+        </div>
+        <div class="desc">Качество высоконагруженного backend: релизы, инциденты, третья линия поддержки.</div>
+      </div>
+      <div class="job" data-reveal>
+        <div>
+          <div class="idx">2018 — 2019</div>
+          <div class="card-title">MoneyRock</div>
+        </div>
+        <div class="desc">CTO финтех-стартапа: архитектура, команда, процесс — с&nbsp;нуля до&nbsp;продукта.</div>
+      </div>
+      <div class="job" data-reveal>
+        <div>
+          <div class="idx">2017 — 2018</div>
+          <div class="card-title">OZON.ru</div>
+        </div>
+        <div class="desc">Руководил тестированием: 60+ человек, тестовая архитектура, автоматизация.</div>
+      </div>
+      <div class="job" data-reveal>
+        <div>
+          <div class="idx">2014 — 2017</div>
+          <div class="card-title">Rambler&Co</div>
+        </div>
+        <div class="desc">Руководил тестированием в&nbsp;цифровой трансформации: переход на&nbsp;микросервисы.</div>
+      </div>
+      <div class="job" data-reveal>
+        <div>
+          <div class="idx">2008 — 2014</div>
+          <div class="card-title">Ранний путь</div>
+        </div>
+        <div class="desc">Шесть лет в&nbsp;информационной безопасности: КриптоПро, Аладдин Р.Д., Актив (Rutoken).</div>
+      </div>
+    </div>
+    <div class="footnote">Подробности по каждой позиции — в резюме и по запросу.</div>
+  </div>
+</section>
+
+<section class="expert" id="expert">
+  <div class="container">
+    <h2 class="h-section" data-reveal>Экспертиза.</h2>
+    <div class="bento">
+      <div class="tile tile-wide" data-reveal>
+        <div class="glyph">✦</div>
+        <div class="tile-h">AI в разработке</div>
+        <p>AI-PDLC полного цикла: агенты в&nbsp;аналитике, разработке и&nbsp;тестировании. SDD (spec-driven development) и&nbsp;harness-слой для агентов — функционал вырос на&nbsp;50% при той же стоимости.</p>
+        <ul class="steps">
+          <li><span class="n">1</span>SDD — спецификации как контракт</li>
+          <li><span class="n">2</span>Harness-слой для агентов</li>
+          <li><span class="n">3</span>Мультиагентная фабрика MVP</li>
+          <li><span class="n">4</span>AI-менторинг команд</li>
+        </ul>
+        <a href="#contact">Обсудить ›</a>
+      </div>
+      <div class="tile" data-reveal>
+        <div class="glyph">◎</div>
+        <div class="tile-h">Метрики</div>
+        <p>Система из&nbsp;20+ инженерных метрик SDLC, связанных с&nbsp;бизнес-целями. Принята как целевая для банка — охват 20&nbsp;000+ сотрудников.</p>
+        <a href="#contact">Обсудить ›</a>
+      </div>
+      <div class="tile" data-reveal>
+        <div class="glyph">⚙︎</div>
+        <div class="tile-h">Стандарты</div>
+        <p>CI/CD, SRE, Quality Engineering. 100% автоматизированных деплоев в&nbsp;продакшен, частота релизов ×1,9.</p>
+        <a href="#contact">Обсудить ›</a>
+      </div>
+      <div class="tile tile-wide" data-reveal>
+        <div class="glyph">◍</div>
+        <div class="tile-h">Люди и гильдии</div>
+        <p>Гильдия качества банка — 100+ человек. Матрицы компетенций, ассессменты, ежегодное ревью: уровень инженеров растёт при прогнозируемом ФОТ. Изменения без прямого подчинения — через договорённости и&nbsp;целеполагание.</p>
+        <a href="#contact">Обсудить ›</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="container">
+    <h2 class="h-section" data-reveal>Проекты.</h2>
+    <p class="body" data-reveal style="max-width:700px; margin-top:30px;">Живые продукты, собранные и&nbsp;развиваемые мультиагентной фабрикой: агенты проходят цикл от&nbsp;анализа до&nbsp;деплоя, ПМ верифицирует результат.</p>
+    <div class="proj-grid">
+      <div class="proj proj-wide" data-reveal>
+        <div class="shot"><img src="assets/projects/ai-factory.png" alt="AI-фабрика"></div>
+        <div class="card-title">AI-фабрика разработки</div>
+        <p>Мультиагентный конвейер, который я&nbsp;спроектировал и&nbsp;написал сам: агенты ведут продукт от&nbsp;анализа требований до&nbsp;деплоя в&nbsp;продакшен, ПМ ставит задачи и&nbsp;верифицирует. Генерирует MVP и&nbsp;развивает продукты без отдельной команды разработки.</p>
+        <div class="tags"><span class="tag">AI-агенты</span><span class="tag">SDD</span><span class="tag">Автономный цикл</span><span class="tag">Флоу-контроль</span></div>
+        <a class="lnk" href="https://github.com/realax07/ai-factory" target="_blank" rel="noopener">Открыть репозиторий ›</a>
+      </div>
+      <div class="proj" data-reveal>
+        <div class="shot"><img src="assets/projects/manchkin.png" alt="Манчкин"></div>
+        <div class="card-title">Game-hub · Манчкин</div>
+        <p>Игровой хаб из&nbsp;семи игр; манчкин — со&nbsp;своим движком и&nbsp;музыкой прямо в&nbsp;браузере. Живой сервер.</p>
+        <div class="tags"><span class="tag">Node.js</span><span class="tag">Live</span></div>
+        <a class="lnk" href="https://188.64.142.40:10443/manchkin/" target="_blank" rel="noopener" title="Сервер использует self-signed сертификат — примите предупреждение браузера, чтобы играть">Играть ›</a>
+      </div>
+      <div class="proj" data-reveal>
+        <div class="shot"><img src="assets/projects/wiki.png" alt="ekotov-wiki"></div>
+        <div class="card-title">ekotov-wiki</div>
+        <p>Пилот фабрики: полноценный сайт с&nbsp;редизайном, разработанный агентами под&nbsp;флоу-контролем — от&nbsp;БА до&nbsp;QA с&nbsp;ревью и&nbsp;CI-воротами.</p>
+        <div class="tags"><span class="tag">Конвейер</span><span class="tag">OpenSpec</span></div>
+        <a class="lnk" href="https://github.com/realax07/ekotov-wiki" target="_blank" rel="noopener">Открыть репозиторий ›</a>
+      </div>
+      <div class="proj" data-reveal>
+        <div class="shot"><img src="assets/projects/child-bot.png" alt="child_bot"></div>
+        <div class="card-title">child_bot</div>
+        <p>Telegram-бот «Дневник сна ребёнка»: агенты ведут разработку от&nbsp;БА до&nbsp;деплоя, гардов-цикл поддерживает сервис живым.</p>
+        <div class="tags"><span class="tag">Telegram-бот</span><span class="tag">Автономный цикл</span></div>
+        <a class="lnk" href="https://github.com/realax07/child_bot" target="_blank" rel="noopener">Открыть репозиторий ›</a>
+      </div>
+      <div class="proj" data-reveal>
+        <div class="shot"><img src="assets/projects/auto-school.png" alt="auto-school"></div>
+        <div class="card-title">auto-school</div>
+        <p>Продукт, собранный и&nbsp;развиваемый фабрикой: от&nbsp;ТЗ до&nbsp;релиза без отдельной команды разработки.</p>
+        <div class="tags"><span class="tag">Фабрика MVP</span><span class="tag">Продукт</span></div>
+        <a class="lnk" href="https://github.com/realax07/auto-school" target="_blank" rel="noopener">Открыть репозиторий ›</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mentoring" id="mentoring">
+  <div class="container">
+    <h2 class="h-section" data-reveal>AI-менторинг.</h2>
+    <p class="body" data-reveal style="max-width:700px; margin-top:30px; color:var(--glyph-inv);">Учу людей и&nbsp;команды работать с&nbsp;AI — из&nbsp;производственной практики, где агенты ежедневно пишут и&nbsp;деплоят код, а&nbsp;не по&nbsp;учебникам.</p>
+    <div class="mentor-grid">
+      <div class="mentor-tile" data-reveal>
+        <div class="glyph">☺</div>
+        <div class="who">Людям</div>
+        <div class="for">инженерам · аналитикам · тестировщикам</div>
+        <p>AI-компетенции на&nbsp;своих рабочих задачах: инструменты, SDD, работа с&nbsp;агентами. От&nbsp;первых промптов до&nbsp;автономных пайплайнов. Карьерный менторинг — как вырасти в&nbsp;новой реальности.</p>
+      </div>
+      <div class="mentor-tile" data-reveal>
+        <div class="glyph">◎</div>
+        <div class="who">Командам</div>
+        <div class="for">продуктовые команды · QA · DevOps</div>
+        <p>Внедрение AI-PDLC в&nbsp;команду: агенты в&nbsp;аналитике, разработке и&nbsp;тестировании, harness-слой, инженерные метрики эффекта. Практика на&nbsp;вашем бэклоге, а&nbsp;не на&nbsp;демо-задачах.</p>
+      </div>
+      <div class="mentor-tile" data-reveal>
+        <div class="glyph">▤</div>
+        <div class="who">Компаниям</div>
+        <div class="for">руководители · CTO · CIO</div>
+        <p>Стратегия AI-трансформации: от&nbsp;пилота до&nbsp;масштабирования на&nbsp;организацию — оргструктура, компетенции, метрики, изменения без&nbsp;прямого подчинения.</p>
+      </div>
+    </div>
+    <div class="mentor-cta" data-reveal>
+      <a class="cta-lg btn-blue" href="#contact">Запросить менторинг</a>
+    </div>
+    <div class="mentor-note">Формат и условия — обсудим лично.</div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="h-section" data-reveal>Свяжитесь.</h2>
+    <p class="body lead" data-reveal>Открыт к разговору об инженерном лидерстве, AI-трансформациях и разработке.</p>
+    <div class="status" data-reveal><span class="dot"></span>Открыт к обсуждению возможностей</div>
+    <div class="contact-rows" data-reveal>
+      <a class="contact-row" href="tel:+79852135590">
+        <span class="k">Телефон</span>
+        <span class="v">+7 (985) 213-55-90</span>
+      </a>
+      <a class="contact-row" href="mailto:realax07@mail.ru">
+        <span class="k">Почта</span>
+        <span class="v">realax07@mail.ru</span>
+      </a>
+      <a class="contact-row" href="https://t.me/dzenr">
+        <span class="k">Telegram</span>
+        <span class="v">@dzenr</span>
+      </a>
+      <a class="contact-row" href="https://www.linkedin.com/in/egor-kotov-193444a8/" target="_blank" rel="noopener">
+        <span class="k">LinkedIn</span>
+        <span class="v">in/ekotov</span>
+      </a>
+    </div>
+    <div class="cta" data-reveal>
+      <a class="cta-lg btn-blue" href="mailto:realax07@mail.ru">Написать</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-cols">
+      <div>
+        <h4>Разделы</h4>
+        <a href="#about">О себе</a>
+        <a href="#exp">Опыт</a>
+        <a href="#projects">Проекты</a>
+        <a href="#mentoring">Менторинг</a>
+        <a href="#contact">Контакты</a>
+      </div>
+      <div>
+        <h4>Связь</h4>
+        <a href="tel:+79852135590">+7 (985) 213-55-90</a>
+        <a href="mailto:realax07@mail.ru">realax07@mail.ru</a>
+        <a href="https://t.me/dzenr">Telegram — @dzenr</a>
+        <a href="https://www.linkedin.com/in/egor-kotov-193444a8/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div>
+        <h4>Профиль</h4>
+        <a href="#top">Head of Engineering</a>
+        <a href="#expert">IT Leader</a>
+        <a href="#about">Москва · Remote</a>
+      </div>
+    </div>
+    <div class="foot-legal">© 2026 Егор Котов. Дизайн-система — по замерам apple.com (wd-scan).</div>
+  </div>
+</footer>
+
+<script>
+  // Тема: .theme-dark из скана apple.com
+  const root = document.documentElement;
+  const toggle = document.getElementById('themeToggle');
+  try { const saved = localStorage.getItem('ek-theme'); if (saved) root.dataset.theme = saved; } catch (e) {}
+  toggle.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('ek-theme', root.dataset.theme); } catch (e) {}
+  });
+
+  // Scroll-reveal
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    revealEls.forEach((el) => io.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add('in'));
+  }
+
+  // Count-up (rAF, cubic ease-out)
+  const counters = document.querySelectorAll('[data-count]');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  counters.forEach((el) => {
+    const target = parseInt(el.dataset.count, 10);
+    const suffix = el.dataset.suffix || '';
+    const fmt = (v) => (el.dataset.prefix || '') + v + suffix;
+    el.textContent = fmt(target);
+    if (reduced || !('IntersectionObserver' in window)) return;
+    el.textContent = fmt(0);
+    const io2 = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        io2.unobserve(el);
+        const t0 = performance.now();
+        const dur = 900;
+        const tick = (t) => {
+          const k = Math.min((t - t0) / dur, 1);
+          el.textContent = fmt(Math.round(target * (1 - Math.pow(1 - k, 3))));
+          if (k < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      });
+    }, { threshold: 0.4 });
+    io2.observe(el);
+  });
+</script>
+
+</body>
+</html>
