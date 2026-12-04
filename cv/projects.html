@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Проекты — Егор Котов</title>
-<meta name="description" content="Проекты Егора Котова: мультиагентная фабрика разработки, СберАвтошкола, game-hub с манчкином, child_bot, ekotov-wiki.">
+<meta name="description" content="Проекты Егора Котова: мультиагентная фабрика разработки, СберАвтошкола, 3D-тренажёр ПДД, game-hub с манчкином, child_bot, ekotov-wiki.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1d1f'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='%23fff' text-anchor='middle'%3EЕК%3C/text%3E%3C/svg%3E">
 <style>
   /* Токены из wd-scan: apple.com */
@@ -95,11 +95,18 @@
 
   /* Разбор проекта */
   .case { background: var(--fill); }
+  .case + .case { border-top: 1px solid var(--hairline); }
   .case-head { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
-  .case-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin: 50px 0 0; }
-  .fact .fv { font-family: var(--font-display); font-size: 21px; font-weight: 700; letter-spacing: 0.231px; }
-  .fact .fk { font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: var(--glyph-tertiary); margin-top: 6px; }
-  .case h3 { font-family: var(--font-display); font-size: 28px; font-weight: 600; line-height: 32px; margin-top: 60px; }
+  .case-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 50px; list-style: none; }
+  .fact { background: var(--fill-tertiary); border-radius: 12px; padding: 20px 20px 28px; }
+  .fact .fv { display: block; font-variant-numeric: tabular-nums; }
+  .fact .fk { display: block; color: var(--glyph-secondary); margin-top: 6px; }
+  .case-tech { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--hairline); }
+  .tech-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; margin-top: 14px; }
+  .tech-facts dd { color: var(--glyph-secondary); margin-top: 4px; }
+  .tech-stack { grid-column: 1 / -1; }
+  .case-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+  .case > .container > h3 { font-family: var(--font-display); font-size: 28px; font-weight: 600; line-height: 32px; margin-top: 60px; }
   .case p.body { margin-top: 20px; max-width: 700px; }
   .pages-list { margin-top: 26px; }
   .pages-list .row { display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--hairline); }
@@ -125,7 +132,9 @@
     .nav-links { display: none; }
     .fan-wrap { height: 400px; }
     .fan-wrap img { width: 74%; }
-    .case-facts { grid-template-columns: 1fr; gap: 24px; }
+    .case-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .fact { padding-inline: 16px; }
+    .tech-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
     .pages-list .t { min-width: 130px; }
     .pages-list .row { flex-wrap: wrap; }
     .others .row { grid-template-columns: 1fr; gap: 8px; }
@@ -143,9 +152,8 @@
     <a class="nav-logo" href="index.html">ЕК</a>
     <div class="nav-links">
       <a href="index.html#about">О себе</a>
-      <a href="index.html#exp">Опыт</a>
+      <a href="index.html#services">Услуги</a>
       <a href="projects.html" class="active">Проекты</a>
-      <a href="index.html#mentoring">Менторинг</a>
       <a href="index.html#contact">Контакты</a>
     </div>
     <div style="display:flex; align-items:center; gap:14px;">
@@ -157,8 +165,8 @@
 <section class="page-hero">
   <div class="container">
     <div class="eyebrow">Проекты</div>
-    <h1 class="display">Продукты, собранные<br>агентами.</h1>
-    <p class="lead sub-21">Каждый проект — от&nbsp;анализа требований до&nbsp;деплоя в&nbsp;продакшен — ведёт мультиагентная фабрика. Я&nbsp;ставлю задачи, верифицирую результат и&nbsp;отвечаю за&nbsp;инженерную культуру.</p>
+    <h1 class="display">Проекты моей<br>AI-фабрики.</h1>
+    <p class="lead sub-21">Я&nbsp;формулирую требования, поручаю агентам часть работы и&nbsp;проверяю результат перед выпуском. Здесь собраны продукты, которые я&nbsp;разрабатывал таким способом.</p>
   </div>
 </section>
 
@@ -170,10 +178,23 @@
       <span class="caption">проект фабрики · live</span>
     </div>
     <p class="body" data-reveal style="max-width:700px; margin-top:28px;">Онлайн-автошкола полного цикла: записаться, выбрать инструктора по&nbsp;рейтингу и&nbsp;свободным часам, готовиться к&nbsp;экзаменам в&nbsp;ГИБДД, следить за&nbsp;знаками и&nbsp;штрафами — всё в&nbsp;одном кабинете, с&nbsp;AI-чатом вместо форм и&nbsp;справок.</p>
-    <div class="case-facts" data-reveal>
-      <div class="fact"><div class="fv">9</div><div class="fk">разделов кабинета ученика — от&nbsp;броней до&nbsp;3D-тренажёра ПДД</div></div>
-      <div class="fact"><div class="fv">2</div><div class="fk">роли с&nbsp;своими кабинетами: ученик и&nbsp;инструктор</div></div>
-      <div class="fact"><div class="fv">AI</div><div class="fk">чат в&nbsp;кабинете: расписание и&nbsp;записи — разговором, без&nbsp;форм</div></div>
+    <ul class="case-facts" role="list" aria-label="Масштаб СберАвтошколы" data-reveal>
+      <li class="fact"><span class="fv h-section">1 600</span><span class="fk caption">вопросов в&nbsp;80&nbsp;билетах</span></li>
+      <li class="fact"><span class="fv h-section">321</span><span class="fk caption">запись в&nbsp;справочнике знаков и&nbsp;табличек</span></li>
+      <li class="fact"><span class="fv h-section">26</span><span class="fk caption">глав правил дорожного движения</span></li>
+      <li class="fact"><span class="fv h-section">2</span><span class="fk caption">кабинета ученика и инструктора</span></li>
+    </ul>
+    <div class="case-tech" data-reveal>
+      <h3 class="card-title">Технический масштаб</h3>
+      <dl class="tech-facts caption">
+        <div><dt>Код приложения</dt><dd>20,8 тыс. строк</dd></div>
+        <div><dt>Серверные модули</dt><dd>30 модулей Python</dd></div>
+        <div><dt>Компоненты интерфейса</dt><dd>23 компонента Vue, из них 14 компонентов страниц</dd></div>
+        <div><dt>Автотесты</dt><dd>587 тестовых функций pytest</dd></div>
+        <div><dt>Спецификации</dt><dd>31 действующая спецификация OpenSpec</dd></div>
+        <div><dt>Поставка</dt><dd>21 завершённый спринт</dd></div>
+        <div class="tech-stack"><dt>Стек</dt><dd>Python · FastAPI · Vue&nbsp;3 · SQLite · Docker Compose · Nginx</dd></div>
+      </dl>
     </div>
   </div>
 
@@ -203,8 +224,39 @@
       <span class="tag">Два кабинета</span>
       <span class="tag">Live</span>
     </div>
-    <div style="margin-top: 40px;" data-reveal>
+    <div class="case-actions" data-reveal>
       <a class="btn-ghost-b" href="https://206.245.133.15/" target="_blank" rel="noopener">Открыть СберАвтошколу ›</a>
+      <a class="btn-ghost-b" href="#pdd-game">3D-тренажёр ПДД ›</a>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="pdd-game" aria-labelledby="pdd-game-title">
+  <div class="container">
+    <div class="case-head" data-reveal>
+      <h2 class="h-section" id="pdd-game-title">3D-тренажёр ПДД</h2>
+    </div>
+    <p class="body" data-reveal>Браузерный тренажёр с&nbsp;Москвой в&nbsp;миниатюре. Можно ездить по&nbsp;городу со&nbsp;светофорами, трамваями и&nbsp;переездами или отрабатывать ситуации из&nbsp;каталога. После попытки тренажёр объясняет ошибки с&nbsp;указанием пунктов ПДД и&nbsp;сохраняет результаты в&nbsp;статистике.</p>
+    <ul class="case-facts" role="list" aria-label="Масштаб 3D-тренажёра ПДД" data-reveal>
+      <li class="fact"><span class="fv h-section">47</span><span class="fk caption">упражнений за&nbsp;рулём</span></li>
+      <li class="fact"><span class="fv h-section">167</span><span class="fk caption">разборов дорожных решений</span></li>
+      <li class="fact"><span class="fv h-section">90</span><span class="fk caption">перекрёстков со светофорами</span></li>
+      <li class="fact"><span class="fv h-section">176</span><span class="fk caption">дорожных участков на&nbsp;карте</span></li>
+    </ul>
+    <div class="case-tech" data-reveal>
+      <h3 class="card-title">Технический масштаб</h3>
+      <dl class="tech-facts caption">
+        <div><dt>Код приложения</dt><dd>7,3 тыс. строк</dd></div>
+        <div><dt>Модули игры и сервера</dt><dd>34 модуля JavaScript</dd></div>
+        <div><dt>Компоненты Godot</dt><dd>6 скриптов и 1 шейдер</dd></div>
+        <div><dt>Автотесты</dt><dd>94 теста Node.js и&nbsp;2 тестовых скрипта Godot</dd></div>
+        <div><dt>Спецификации</dt><dd>2 документа · ТЗ и&nbsp;контракт интеграции</dd></div>
+        <div><dt>Поставка</dt><dd>Первая рабочая сборка</dd></div>
+        <div class="tech-stack"><dt>Стек</dt><dd>Godot&nbsp;4.6 · GDScript · JavaScript · WebAssembly · Node.js · SQLite</dd></div>
+      </dl>
+    </div>
+    <div class="case-actions" data-reveal>
+      <a class="btn-ghost-b" href="https://github.com/realax07/pdd-game" target="_blank" rel="noopener">Репозиторий тренажёра ›</a>
     </div>
   </div>
 </section>
@@ -216,7 +268,7 @@
     <div style="margin-top: 40px;">
       <div class="row" data-reveal>
         <div class="card-title">AI-фабрика разработки</div>
-        <div class="body">Мультиагентный конвейер: от&nbsp;анализа требований до&nbsp;деплоя — я&nbsp;ставлю задачи, агенты пишут, я&nbsp;верифицирую</div>
+        <div class="body">Инструмент, который я&nbsp;создал для разработки продуктов с&nbsp;AI-агентами, от&nbsp;первой версии до&nbsp;выпуска обновлений.</div>
         <div class="soon">разбор готовится</div>
       </div>
       <div class="row" data-reveal>
@@ -226,7 +278,7 @@
       </div>
       <div class="row" data-reveal>
         <div class="card-title">ekotov-wiki</div>
-        <div class="body">Пилот фабрики: сайт с&nbsp;полным редизайном, разработанный агентами под&nbsp;флоу-контролем</div>
+        <div class="body">Сайт с&nbsp;базой знаний, на&nbsp;котором я&nbsp;проверил, как фабрика справляется с&nbsp;редизайном.</div>
         <div class="soon">разбор готовится</div>
       </div>
       <div class="row" data-reveal>
