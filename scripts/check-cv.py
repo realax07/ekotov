@@ -19,7 +19,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 CV_DIR = REPO / "cv"
-INDEX = CV_DIR / "index.html"
+# Все html-страницы сайта (index + проекты и будущие).
+PAGES = sorted(CV_DIR.glob("*.html"))
 
 # Схемы и якоря, которые не проверяем на диске.
 SKIP_PREFIXES = ("#", "mailto:", "tel:", "http://", "https://", "data:")
@@ -88,25 +89,28 @@ def collect_attrs(html_text: str):
 def main() -> int:
     errors: list[str] = []
 
-    # (a)+(b)+(c) — index.html
-    if not INDEX.is_file():
-        errors.append("cv/index.html не найден")
-    else:
-        html_text = INDEX.read_text(encoding="utf-8")
+    # (a)+(b)+(c) — все html-страницы cv/
+    if not PAGES:
+        errors.append("cv/*.html не найдены")
+    for page in PAGES:
+        html_text = page.read_text(encoding="utf-8")
         attrs, parse_errors, broken = collect_attrs(html_text)
         if broken:
-            errors.extend(parse_errors)
+            errors.extend(f"{page.name}: {m}" for m in parse_errors)
         for attr, value, line in attrs:
             if attr == "__parse_error__":
                 continue
             if not value or value.startswith(SKIP_PREFIXES):
                 continue
-            if ABSOLUTE_BAD.search(value):  # (b)
-                errors.append(f"строка {line}: абсолютный путь в {attr}=\"{value}\"")
+            base = value.split("#", 1)[0]  # якорь не влияет на существование файла
+            if not base:
                 continue
-            target = (CV_DIR / value).resolve()  # (c) — пути относительны cv/
+            if ABSOLUTE_BAD.search(value):  # (b)
+                errors.append(f"{page.name}, строка {line}: абсолютный путь в {attr}=\"{value}\"")
+                continue
+            target = (CV_DIR / base).resolve()  # (c) — пути относительны cv/
             if not target.exists():
-                errors.append(f"строка {line}: {attr}=\"{value}\" — файл не найден")
+                errors.append(f"{page.name}, строка {line}: {attr}=\"{value}\" — файл не найден")
 
     # (d) — секреты по текстовым файлам репо
     for path in sorted(REPO.rglob("*")):
@@ -139,7 +143,7 @@ def main() -> int:
         for err in errors:
             print(f"  - {err}", file=sys.stderr)
         return 1
-    print("OK: cv/index.html, пути, ресурсы, секреты, .env — чисто")
+    print("OK: html-страницы, пути, ресурсы, секреты, .env — чисто")
     return 0
 
 

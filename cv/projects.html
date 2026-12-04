@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проекты — Егор Котов</title>
+<meta name="description" content="Проекты Егора Котова: мультиагентная фабрика разработки, СберАвтошкола, game-hub с манчкином, child_bot, ekotov-wiki.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1d1f'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='%23fff' text-anchor='middle'%3EЕК%3C/text%3E%3C/svg%3E">
+<style>
+  /* Токены из wd-scan: apple.com */
+  :root {
+    --glyph: #1d1d1f;
+    --glyph-secondary: rgba(0, 0, 0, 0.72);
+    --glyph-tertiary: rgba(0, 0, 0, 0.48);
+    --glyph-inv: rgba(255, 255, 255, 0.8);
+    --fill: #ffffff;
+    --fill-tertiary: #f5f5f7;
+    --fill-blue: #0071e3;
+    --link: #0066cc;
+    --link-dark: #2997ff;
+    --hairline: rgba(0, 0, 0, 0.04);
+    --tile-bg: #272729;
+    --hero-bg: #000000;
+    --ease: cubic-bezier(0.4, 0, 0.6, 1);
+    --card-shadow: rgba(0, 0, 0, 0.22) 3px 5px 30px 0px;
+    --font-display: 'SF Pro Display', 'SF Pro Icons', 'Helvetica Neue', 'Helvetica', 'Arial', system-ui, sans-serif;
+    --font-text: 'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', 'Helvetica', 'Arial', system-ui, sans-serif;
+  }
+  html[data-theme="dark"] {
+    --glyph: #f5f5f7;
+    --glyph-secondary: rgba(255, 255, 255, 0.72);
+    --glyph-tertiary: rgba(255, 255, 255, 0.48);
+    --fill: #000000;
+    --fill-tertiary: #161617;
+    --hairline: rgba(255, 255, 255, 0.12);
+    --tile-bg: #1d1d1f;
+    --link: #2997ff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-text); color: var(--glyph); background: var(--fill); -webkit-font-smoothing: antialiased;
+    transition: background-color 0.4s ease, color 0.4s ease; }
+
+  nav { position: sticky; top: 0; z-index: 100; height: 48px;
+    background: rgba(0, 0, 0, 0.8);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px); }
+  .nav-inner { max-width: 1024px; margin: 0 auto; height: 48px; display: flex; align-items: center; justify-content: space-between; padding: 0 22px; }
+  .nav-logo { color: #fff; font-size: 17px; font-weight: 600; text-decoration: none; font-family: var(--font-display); }
+  .nav-links { display: flex; gap: 34px; }
+  .nav-links a { color: rgba(255,255,255,0.8); font-size: 12px; line-height: 16px; font-weight: 400; letter-spacing: -0.12px; text-decoration: none; transition: color 0.32s var(--ease); }
+  .nav-links a:hover { color: #fff; }
+  .nav-links a.active { color: #fff; }
+  .theme-toggle { background: none; border: 0; cursor: pointer; color: rgba(255,255,255,0.8); font-size: 16px; line-height: 1; padding: 6px; border-radius: 50%; transition: color 0.32s var(--ease), transform 0.24s var(--ease); }
+  .theme-toggle:hover { color: #fff; transform: scale(1.08); }
+
+  section { padding: 90px 22px; }
+  .container { max-width: 980px; margin: 0 auto; }
+
+  .display { font-family: var(--font-display); font-size: 56px; font-weight: 600; line-height: 60px; letter-spacing: -0.28px; }
+  .h-section { font-family: var(--font-display); font-size: 40px; font-weight: 600; line-height: 44px; }
+  .h-tile { font-family: var(--font-display); font-size: 32px; font-weight: 600; line-height: 36px; }
+  .card-title { font-family: var(--font-display); font-size: 21px; font-weight: 700; line-height: 25px; letter-spacing: 0.231px; }
+  .sub-21 { font-family: var(--font-display); font-size: 21px; font-weight: 400; line-height: 25px; letter-spacing: 0.231px; }
+  .body { font-size: 17px; font-weight: 400; line-height: 1.47; letter-spacing: -0.374px; color: var(--glyph-secondary); }
+  .caption { font-size: 14px; font-weight: 400; line-height: 18px; letter-spacing: -0.224px; color: var(--glyph-tertiary); }
+
+  .cta-lg { display: inline-block; border-radius: 980px; font-size: 17px; line-height: 20px; font-weight: 400; padding: 11px 21px; text-decoration: none; }
+  .btn-blue { background: var(--fill-blue); color: #fff; transition: background-color 0.24s var(--ease); }
+  .btn-blue:hover { background: #0077ed; }
+  .btn-ghost-b { display: inline-block; border-radius: 980px; font-size: 14px; line-height: 18px; font-weight: 400; padding: 8px 15px; text-decoration: none; color: var(--link); border: 1px solid var(--link); background: rgba(0,0,0,0); transition: background-color 0.24s var(--ease); }
+  .btn-ghost-b:hover { background: rgba(0,102,204,0.06); }
+
+  [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s var(--ease); }
+  [data-reveal].in { opacity: 1; transform: none; }
+
+  /* Хиро страницы */
+  .page-hero { background: var(--hero-bg); color: #fff; padding: 110px 22px 100px; text-align: center; }
+  .page-hero .eyebrow { font-size: 17px; color: var(--glyph-inv); letter-spacing: -0.374px; margin-bottom: 14px; }
+  .page-hero .lead { max-width: 640px; margin: 22px auto 0; color: var(--glyph-inv); }
+
+  /* Веер скринов */
+  .fan-wrap { position: relative; height: 540px; margin: 70px auto 0; max-width: 1000px; perspective: 1600px; }
+  .fan-wrap img { position: absolute; left: 50%; top: 30px; width: 58%; max-width: 620px;
+    border-radius: 12px; border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 30px 70px rgba(0,0,0,0.55), 0 4px 16px rgba(0,0,0,0.35);
+    transform-origin: 50% 120%; transition: transform 0.5s var(--ease); }
+  .fan-wrap .f1 { transform: translateX(-50%) rotate(-10deg) translateX(-14%); z-index: 1; }
+  .fan-wrap .f2 { transform: translateX(-50%) rotate(8deg) translateX(14%); z-index: 2; }
+  .fan-wrap .f3 { transform: translateX(-50%) rotate(-3deg); z-index: 3; }
+  .fan-wrap:hover .f1 { transform: translateX(-50%) rotate(-13deg) translateX(-20%); }
+  .fan-wrap:hover .f2 { transform: translateX(-50%) rotate(11deg) translateX(20%); }
+  .fan-wrap:hover .f3 { transform: translateX(-50%) rotate(-2deg) translateY(-2%) scale(1.02); }
+  .fan-wrap.dark-img img { border-color: rgba(255,255,255,0.14); }
+
+  /* Разбор проекта */
+  .case { background: var(--fill); }
+  .case-head { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
+  .case-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin: 50px 0 0; }
+  .fact .fv { font-family: var(--font-display); font-size: 21px; font-weight: 700; letter-spacing: 0.231px; }
+  .fact .fk { font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: var(--glyph-tertiary); margin-top: 6px; }
+  .case h3 { font-family: var(--font-display); font-size: 28px; font-weight: 600; line-height: 32px; margin-top: 60px; }
+  .case p.body { margin-top: 20px; max-width: 700px; }
+  .pages-list { margin-top: 26px; }
+  .pages-list .row { display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--hairline); }
+  .pages-list .n { font-variant-numeric: tabular-nums; font-size: 12px; color: var(--glyph-tertiary); min-width: 22px; }
+  .pages-list .t { font-size: 17px; font-weight: 600; letter-spacing: -0.374px; min-width: 210px; }
+  .pages-list .d { font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: var(--glyph-secondary); }
+  .tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 40px; }
+  .tag { font-size: 14px; letter-spacing: -0.224px; color: var(--glyph-secondary); background: var(--fill-tertiary); border-radius: 980px; padding: 8px 16px; }
+
+  /* Остальные проекты */
+  .others { background: var(--fill-tertiary); }
+  .others .row { display: grid; grid-template-columns: 230px 1fr auto; gap: 26px; align-items: center; padding: 26px 0; border-bottom: 1px solid var(--hairline); }
+  .others .row:last-child { border-bottom: 0; }
+  .others .soon { font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: var(--glyph-tertiary); white-space: nowrap; }
+
+  footer { background: var(--fill-tertiary); padding: 0 22px 40px; }
+  footer .container { border-top: 1px solid var(--hairline); padding-top: 20px; }
+
+  @media (max-width: 768px) {
+    section { padding: 70px 22px; }
+    .display { font-size: 40px; line-height: 44px; }
+    .h-section { font-size: 32px; line-height: 36px; }
+    .nav-links { display: none; }
+    .fan-wrap { height: 400px; }
+    .fan-wrap img { width: 74%; }
+    .case-facts { grid-template-columns: 1fr; gap: 24px; }
+    .pages-list .t { min-width: 130px; }
+    .pages-list .row { flex-wrap: wrap; }
+    .others .row { grid-template-columns: 1fr; gap: 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    [data-reveal] { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">ЕК</a>
+    <div class="nav-links">
+      <a href="index.html#about">О себе</a>
+      <a href="index.html#exp">Опыт</a>
+      <a href="projects.html" class="active">Проекты</a>
+      <a href="index.html#mentoring">Менторинг</a>
+      <a href="index.html#contact">Контакты</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <button class="theme-toggle" id="themeToggle" aria-label="Тема">◐</button>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow">Проекты</div>
+    <h1 class="display">Продукты, собранные<br>агентами.</h1>
+    <p class="lead sub-21">Каждый проект — от&nbsp;анализа требований до&nbsp;деплоя в&nbsp;продакшен — ведёт мультиагентная фабрика. Я&nbsp;ставлю задачи, верифицирую результат и&nbsp;отвечаю за&nbsp;инженерную культуру.</p>
+  </div>
+</section>
+
+<!-- СБЕРавтошкола: детальный разбор -->
+<section class="case" id="autoschool">
+  <div class="container">
+    <div class="case-head" data-reveal>
+      <h2 class="h-section">СберАвтошкола</h2>
+      <span class="caption">проект фабрики · live</span>
+    </div>
+    <p class="body" data-reveal style="max-width:700px; margin-top:28px;">Онлайн-автошкола полного цикла: записаться, выбрать инструктора по&nbsp;рейтингу и&nbsp;свободным часам, готовиться к&nbsp;экзаменам в&nbsp;ГИБДД, следить за&nbsp;знаками и&nbsp;штрафами — всё в&nbsp;одном кабинете, с&nbsp;AI-чатом вместо форм и&nbsp;справок.</p>
+    <div class="case-facts" data-reveal>
+      <div class="fact"><div class="fv">9</div><div class="fk">разделов кабинета ученика — от&nbsp;броней до&nbsp;3D-тренажёра ПДД</div></div>
+      <div class="fact"><div class="fv">2</div><div class="fk">роли с&nbsp;своими кабинетами: ученик и&nbsp;инструктор</div></div>
+      <div class="fact"><div class="fv">AI</div><div class="fk">чат в&nbsp;кабинете: расписание и&nbsp;записи — разговором, без&nbsp;форм</div></div>
+    </div>
+  </div>
+
+  <!-- веер скринов на черном -->
+  <div style="background:#000; padding: 90px 0 80px; margin-top: 70px;">
+    <div class="fan-wrap dark-img" data-reveal>
+      <img class="f1" src="assets/projects/as-p-home.png" alt="Главная кабинета">
+      <img class="f2" src="assets/projects/as-p-tickets.png" alt="Билеты ПДД">
+      <img class="f3" src="assets/projects/as-p-instructor.png" alt="Выбор инструктора">
+    </div>
+    <p class="caption" style="text-align:center; color:rgba(255,255,255,0.48); margin-top: 40px;">Кабинет ученика · выбор инструктора · билеты ПДД</p>
+  </div>
+
+  <div class="container">
+    <h3 data-reveal>Что внутри.</h3>
+    <div class="pages-list" data-reveal>
+      <div class="row"><span class="n">01</span><span class="t">Выбор инструктора</span><span class="d">Фильтры по&nbsp;автомобилю, стажу и&nbsp;рейтингу; свободные часы инструкторов; заявка — в&nbsp;один клик</span></div>
+      <div class="row"><span class="n">02</span><span class="t">AI-чат кабинета</span><span class="d">Расписание, записи и&nbsp;вопросы — разговором: бот понимает контекст и&nbsp;показывает данные из&nbsp;кабинета</span></div>
+      <div class="row"><span class="n">03</span><span class="t">Билеты ПДД</span><span class="d">Подготовка к&nbsp;экзамену в&nbsp;ГИБДД + 3D-тренажёр ПДД (beta)</span></div>
+      <div class="row"><span class="n">04</span><span class="t">Мои заявки и брони</span><span class="d">Статусы рассмотрения, бронирование практических занятий, календарь недели</span></div>
+      <div class="row"><span class="n">05</span><span class="t">Знаки и штрафы</span><span class="d">Учебные модули по&nbsp;знакам и&nbsp;контроль штрафов ученика</span></div>
+      <div class="row"><span class="n">06</span><span class="t">Кабинет инструктора</span><span class="d">Отдельный контур: заявки учеников, расписание и&nbsp;профиль с&nbsp;рейтингом</span></div>
+    </div>
+    <div class="tags" data-reveal>
+      <span class="tag">Мультиагентная фабрика</span>
+      <span class="tag">AI-чат</span>
+      <span class="tag">Два кабинета</span>
+      <span class="tag">Live</span>
+    </div>
+    <div style="margin-top: 40px;" data-reveal>
+      <a class="btn-ghost-b" href="https://206.245.133.15/" target="_blank" rel="noopener">Открыть СберАвтошколу ›</a>
+    </div>
+  </div>
+</section>
+
+<!-- Остальные проекты -->
+<section class="others" id="others">
+  <div class="container">
+    <h2 class="h-section" data-reveal>Другие проекты.</h2>
+    <div style="margin-top: 40px;">
+      <div class="row" data-reveal>
+        <div class="card-title">AI-фабрика разработки</div>
+        <div class="body">Мультиагентный конвейер: от&nbsp;анализа требований до&nbsp;деплоя — я&nbsp;ставлю задачи, агенты пишут, я&nbsp;верифицирую</div>
+        <div class="soon">разбор готовится</div>
+      </div>
+      <div class="row" data-reveal>
+        <div class="card-title">game-hub · Манчкин</div>
+        <div class="body">Игровой хаб из&nbsp;семи игр; манчкин — со&nbsp;своим движком и&nbsp;музыкой, прямо в&nbsp;браузере</div>
+        <div class="soon">разбор готовится</div>
+      </div>
+      <div class="row" data-reveal>
+        <div class="card-title">ekotov-wiki</div>
+        <div class="body">Пилот фабрики: сайт с&nbsp;полным редизайном, разработанный агентами под&nbsp;флоу-контролем</div>
+        <div class="soon">разбор готовится</div>
+      </div>
+      <div class="row" data-reveal>
+        <div class="card-title">child_bot</div>
+        <div class="body">Telegram-бот «Дневник сна ребёнка»: диалог вместо форм, тренды и&nbsp;мягкие напоминания</div>
+        <div class="soon">разбор готовится</div>
+      </div>
+    </div>
+    <div style="margin-top: 50px;" data-reveal>
+      <a class="cta-lg btn-blue" href="index.html">← На главную</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="caption">© 2026 Егор Котов. Дизайн-система — по замерам apple.com (wd-scan).</div>
+  </div>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const toggle = document.getElementById('themeToggle');
+  try { const saved = localStorage.getItem('ek-theme'); if (saved) root.dataset.theme = saved; } catch (e) {}
+  toggle.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('ek-theme', root.dataset.theme); } catch (e) {}
+  });
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    revealEls.forEach((el) => io.observe(el));
+  } else revealEls.forEach((el) => el.classList.add('in'));
+</script>
+
+</body>
+</html>

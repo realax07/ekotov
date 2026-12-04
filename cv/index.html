@@ -120,9 +120,10 @@
   /* ---------- Опыт: тезисы ---------- */
   .exp { background: var(--fill); }
   .timeline { margin-top: 60px; }
-  .job { display: grid; grid-template-columns: 250px 1fr; gap: 30px; padding: 28px 0; border-bottom: 1px solid var(--hairline);
+  .job { display: grid; grid-template-columns: 250px 1fr; gap: 30px; padding: 28px 24px; margin: 0 -24px; border-radius: 12px; border-bottom: 1px solid var(--hairline);
     transition: background-color 0.24s var(--ease); }
   .job:hover { background: var(--fill-tertiary); }
+  .job + .job { border-top: none; }
   .job .idx { font-variant-numeric: tabular-nums; font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: var(--glyph-tertiary); margin-bottom: 10px; }
   .job .desc { font-size: 17px; line-height: 1.47; letter-spacing: -0.374px; color: var(--glyph-secondary); }
   .exp .footnote { margin-top: 26px; font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: var(--glyph-tertiary); }
@@ -139,7 +140,20 @@
   .proj .tag { font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: var(--glyph-secondary); background: var(--fill); border-radius: 980px; padding: 4px 12px; }
   .proj .lnk { display: inline-block; margin-top: 16px; font-size: 14px; line-height: 18px; letter-spacing: -0.224px; color: var(--link); text-decoration: none; }
   .proj .lnk:hover { text-decoration: underline; }
+  .proj .links { display: flex; gap: 20px; margin-top: 16px; }
   .proj-wide { grid-column: span 2; }
+
+  /* Веер скринов (мини, в карточке) */
+  .fan-mini { position: relative; height: 250px; margin-bottom: 8px; }
+  .fan-mini img { position: absolute; left: 50%; top: 12px; width: 86%; max-width: 380px;
+    border-radius: 8px; border: 1px solid var(--hairline); box-shadow: var(--card-shadow);
+    transform-origin: 50% 115%; transition: transform 0.4s var(--ease); }
+  .fan-mini .f1 { transform: translateX(-50%) rotate(-6deg) translateX(-11%); z-index: 1; }
+  .fan-mini .f2 { transform: translateX(-50%) rotate(5deg) translateX(11%); z-index: 2; }
+  .fan-mini .f3 { transform: translateX(-50%) rotate(-2deg); z-index: 3; }
+  .proj:hover .fan-mini .f1 { transform: translateX(-50%) rotate(-8deg) translateX(-15%); }
+  .proj:hover .fan-mini .f2 { transform: translateX(-50%) rotate(7deg) translateX(15%); }
+  .proj:hover .fan-mini .f3 { transform: translateX(-50%) rotate(-1deg) scale(1.02); }
 
   /* ---------- Менторинг ---------- */
   .mentoring { background: var(--hero-bg); color: #fff; }
@@ -206,7 +220,9 @@
     .nav-links { display: none; }
     .burger { display: block; }
     .stats { grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 50px; }
-    .job { grid-template-columns: 1fr; gap: 10px; padding: 26px 0; }
+    .job { grid-template-columns: 1fr; gap: 10px; margin: 0 -22px; padding: 26px 22px; }
+    .fan-mini { height: 190px; }
+    .fan-mini img { width: 92%; }
     .proj-grid { grid-template-columns: 1fr; }
     .proj-wide { grid-column: span 1; }
     .mentor-grid { grid-template-columns: 1fr; }
@@ -231,7 +247,7 @@
     <div class="nav-links">
       <a href="#about">О себе</a>
       <a href="#exp">Опыт</a>
-      <a href="#projects">Проекты</a>
+      <a href="projects.html">Проекты</a>
       <a href="#mentoring">Менторинг</a>
       <a href="#contact">Контакты</a>
     </div>
@@ -307,56 +323,56 @@
           <div class="card-title">Сбер</div>
           <div class="role">Head of Engineering</div>
         </div>
-        <div class="desc">AI-трансформация инженерной функции: 15&nbsp;команд, 100&nbsp;человек. Функционал +50% при той же стоимости, Lead Time −32%, частота релизов ×1,9.</div>
+        <div class="desc">Крупнейший банк страны. Веду инженерную функцию трайба автокредитования — 15&nbsp;команд — и&nbsp;её переход на&nbsp;разработку с&nbsp;AI-агентами: от&nbsp;первого пилота до&nbsp;производственного контура.</div>
       </div>
       <div class="job" data-reveal>
         <div>
           <div class="idx">2022 — 2023</div>
           <div class="card-title">Банк ДОМ.РФ</div>
         </div>
-        <div class="desc">Вёл гильдию качества банка — 100+ человек, менял инженерные практики всей разработки.</div>
+        <div class="desc">Государственный банк развития. Собрал и&nbsp;вёл гильдию качества на&nbsp;100+ инженеров — менял практики всей разработки через сообщество, а&nbsp;не&nbsp;администрацию.</div>
       </div>
       <div class="job" data-reveal>
         <div>
           <div class="idx">2021 — 2022</div>
           <div class="card-title">CMA Small Systems AB</div>
         </div>
-        <div class="desc">Выстроил качество и автоматизацию в международных проектах: E2E-цикл менее 20&nbsp;минут.</div>
+        <div class="desc">Шведский вендор банковских систем. Выстроил качество и&nbsp;автоматизацию в&nbsp;международных проектах — там, где требования к&nbsp;надёжности измеряются репутацией.</div>
       </div>
       <div class="job" data-reveal>
         <div>
           <div class="idx">2019 — 2020</div>
           <div class="card-title">Брокеркредитсервис</div>
         </div>
-        <div class="desc">Качество высоконагруженного backend: релизы, инциденты, третья линия поддержки.</div>
+        <div class="desc">Крупный российский брокер. Отвечал за&nbsp;качество высоконагруженной торговой платформы — где цена ошибки измеряется деньгами клиентов.</div>
       </div>
       <div class="job" data-reveal>
         <div>
           <div class="idx">2018 — 2019</div>
           <div class="card-title">MoneyRock</div>
         </div>
-        <div class="desc">CTO финтех-стартапа: архитектура, команда, процесс — с&nbsp;нуля до&nbsp;продукта.</div>
+        <div class="desc">Финтех-стартап. Собрал технологию целиком — архитектура, команда, процесс — и&nbsp;довёл до&nbsp;продукта в&nbsp;руках пользователей.</div>
       </div>
       <div class="job" data-reveal>
         <div>
           <div class="idx">2017 — 2018</div>
           <div class="card-title">OZON.ru</div>
         </div>
-        <div class="desc">Руководил тестированием: 60+ человек, тестовая архитектура, автоматизация.</div>
+        <div class="desc">Крупнейший e-commerce страны. Руководил тестированием в&nbsp;эпоху масштабирования — скорость релизов без&nbsp;потери качества.</div>
       </div>
       <div class="job" data-reveal>
         <div>
           <div class="idx">2014 — 2017</div>
           <div class="card-title">Rambler&Co</div>
         </div>
-        <div class="desc">Руководил тестированием в&nbsp;цифровой трансформации: переход на&nbsp;микросервисы.</div>
+        <div class="desc">Медийный холдинг №1 своего времени. Участвовал в&nbsp;цифровой трансформации: микросервисы, новые процессы, новые масштабы.</div>
       </div>
       <div class="job" data-reveal>
         <div>
           <div class="idx">2008 — 2014</div>
           <div class="card-title">Ранний путь</div>
         </div>
-        <div class="desc">Шесть лет в&nbsp;информационной безопасности: КриптоПро, Аладдин Р.Д., Актив (Rutoken).</div>
+        <div class="desc">Шесть лет в&nbsp;информационной безопасности — КриптоПро, Аладдин Р.Д., Rutoken: инженерная школа, где важен каждый байт.</div>
       </div>
     </div>
     <div class="footnote">Подробности по каждой позиции — в резюме и по запросу.</div>
@@ -411,14 +427,18 @@
         <div class="card-title">AI-фабрика разработки</div>
         <p>Мультиагентный конвейер, который я&nbsp;спроектировал и&nbsp;написал сам: агенты ведут продукт от&nbsp;анализа требований до&nbsp;деплоя в&nbsp;продакшен, ПМ ставит задачи и&nbsp;верифицирует. Генерирует MVP и&nbsp;развивает продукты без отдельной команды разработки.</p>
         <div class="tags"><span class="tag">AI-агенты</span><span class="tag">SDD</span><span class="tag">Автономный цикл</span><span class="tag">Флоу-контроль</span></div>
-        <a class="lnk" href="https://github.com/realax07/ai-factory" target="_blank" rel="noopener">Открыть репозиторий ›</a>
+        <div class="links"><a class="lnk" href="projects.html">Подробнее ›</a><a class="lnk" href="https://github.com/realax07/ai-factory" target="_blank" rel="noopener">Репозиторий ›</a></div>
       </div>
       <div class="proj" data-reveal>
-        <div class="shot"><img src="assets/projects/manchkin.png" alt="Манчкин"></div>
-        <div class="card-title">Game-hub · Манчкин</div>
-        <p>Игровой хаб из&nbsp;семи игр; манчкин — со&nbsp;своим движком и&nbsp;музыкой прямо в&nbsp;браузере. Живой сервер.</p>
-        <div class="tags"><span class="tag">Node.js</span><span class="tag">Live</span></div>
-        <a class="lnk" href="https://188.64.142.40:10443/manchkin/" target="_blank" rel="noopener" title="Сервер использует self-signed сертификат — примите предупреждение браузера, чтобы играть">Играть ›</a>
+        <div class="fan-mini">
+          <img class="f1" src="assets/projects/as-p-home.png" alt="">
+          <img class="f2" src="assets/projects/as-p-tickets.png" alt="">
+          <img class="f3" src="assets/projects/as-p-instructor.png" alt="СберАвтошкола — выбор инструктора">
+        </div>
+        <div class="card-title">СберАвтошкола</div>
+        <p>Онлайн-автошкола полного цикла, собранная фабрикой: выбор инструктора по&nbsp;рейтингу, билеты ПДД, AI-чат в&nbsp;кабинете ученика. Живой продукт.</p>
+        <div class="tags"><span class="tag">Фабрика MVP</span><span class="tag">AI-чат</span><span class="tag">Live</span></div>
+        <div class="links"><a class="lnk" href="projects.html">Подробнее ›</a><a class="lnk" href="https://206.245.133.15/" target="_blank" rel="noopener">Открыть сайт ›</a></div>
       </div>
       <div class="proj" data-reveal>
         <div class="shot"><img src="assets/projects/wiki.png" alt="ekotov-wiki"></div>
@@ -435,11 +455,11 @@
         <a class="lnk" href="https://github.com/realax07/child_bot" target="_blank" rel="noopener">Открыть репозиторий ›</a>
       </div>
       <div class="proj" data-reveal>
-        <div class="shot"><img src="assets/projects/auto-school.png" alt="auto-school"></div>
-        <div class="card-title">auto-school</div>
-        <p>Продукт, собранный и&nbsp;развиваемый фабрикой: от&nbsp;ТЗ до&nbsp;релиза без отдельной команды разработки.</p>
-        <div class="tags"><span class="tag">Фабрика MVP</span><span class="tag">Продукт</span></div>
-        <a class="lnk" href="https://github.com/realax07/auto-school" target="_blank" rel="noopener">Открыть репозиторий ›</a>
+        <div class="shot"><img src="assets/projects/manchkin.png" alt="Манчкин"></div>
+        <div class="card-title">Game-hub · Манчкин</div>
+        <p>Игровой хаб из&nbsp;семи игр; манчкин — со&nbsp;своим движком и&nbsp;музыкой прямо в&nbsp;браузере. Живой сервер.</p>
+        <div class="tags"><span class="tag">Node.js</span><span class="tag">Live</span></div>
+        <div class="links"><a class="lnk" href="https://188.64.142.40:10443/manchkin/" target="_blank" rel="noopener" title="Сервер использует self-signed сертификат — примите предупреждение браузера, чтобы играть">Играть ›</a></div>
       </div>
     </div>
   </div>
@@ -514,7 +534,7 @@
         <h4>Разделы</h4>
         <a href="#about">О себе</a>
         <a href="#exp">Опыт</a>
-        <a href="#projects">Проекты</a>
+        <a href="projects.html">Проекты</a>
         <a href="#mentoring">Менторинг</a>
         <a href="#contact">Контакты</a>
       </div>
