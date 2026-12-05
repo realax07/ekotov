@@ -59,6 +59,23 @@
   .theme-toggle:hover { color: #fff; transform: scale(1.08); }
   .burger { display: none; background: none; border: 0; cursor: pointer; }
   .burger span { display: block; width: 18px; height: 1px; background: #fff; margin: 4px 0; }
+  /* Мобильная шторка */
+  .mobile-menu { position: fixed; inset: 48px 0 0 0; z-index: 99; display: none;
+    background: rgba(0, 0, 0, 0.88);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    padding: 24px 22px; }
+  .mobile-menu.open { display: flex; flex-direction: column; }
+  .mobile-menu a { color: rgba(255,255,255,0.85); font-family: var(--font-display);
+    font-size: 28px; font-weight: 600; line-height: 34px; letter-spacing: 0.231px;
+    text-decoration: none; padding: 16px 4px; border-bottom: 1px solid rgba(255,255,255,0.08);
+    opacity: 0; transform: translateY(-8px); }
+  .mobile-menu.open a { animation: rise 0.45s var(--ease) forwards; }
+  .mobile-menu.open a:nth-child(1) { animation-delay: 0.05s; }
+  .mobile-menu.open a:nth-child(2) { animation-delay: 0.11s; }
+  .mobile-menu.open a:nth-child(3) { animation-delay: 0.17s; }
+  .mobile-menu.open a:nth-child(4) { animation-delay: 0.23s; }
+  .mobile-menu.open a:nth-child(5) { animation-delay: 0.29s; }
 
   section { padding: 110px 22px; }
   .container { max-width: 980px; margin: 0 auto; }
@@ -210,10 +227,17 @@
     </div>
     <div style="display:flex; align-items:center; gap:14px;">
       <button class="theme-toggle" id="themeToggle" aria-label="Тема">◐</button>
-      <button class="burger" aria-label="Меню"><span></span><span></span></button>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
     </div>
   </div>
 </nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">О себе</a>
+  <a href="projects.html">Проекты</a>
+  <a href="#services">Услуги</a>
+  <a href="#contact">Контакты</a>
+</div>
 
 <main>
 
@@ -387,6 +411,18 @@
     root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
     try { localStorage.setItem('ek-theme', root.dataset.theme); } catch (e) {}
   });
+
+  // Мобильная шторка
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => {
+    menu.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+  }));
 
   // Scroll-reveal
   const revealEls = document.querySelectorAll('[data-reveal]');
