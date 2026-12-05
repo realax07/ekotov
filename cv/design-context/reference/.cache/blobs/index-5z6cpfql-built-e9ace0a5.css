@@ -1,0 +1,98 @@
+[data-component-list~="Holiday2026"].holiday-2026-yellow, html.no-js [data-component-list~="Holiday2026"][data-holiday-default="yellow"] { --holiday-background: #822704; background-color: var(--holiday-background); }
+[data-component-list~="Holiday2026"].holiday-2026-blue, html.no-js [data-component-list~="Holiday2026"][data-holiday-default="blue"] { --holiday-background: #00224D; background-color: var(--holiday-background); }
+[data-component-list~="Holiday2026"].holiday-2026-green, html.no-js [data-component-list~="Holiday2026"][data-holiday-default="green"] { --holiday-background: #1A4C44; background-color: var(--holiday-background); }
+[data-component-list~="Holiday2026"].holiday-2026-pink, html.no-js [data-component-list~="Holiday2026"][data-holiday-default="pink"] { --holiday-background: #5A122C; background-color: var(--holiday-background); }
+html.text-zoom [data-component-list~="Holiday2026"] .tile-copy-wrapper { background-color: var(--holiday-background); }
+.section-hero [data-tile-id="ipad"] .tile-content { margin-left: 338px; }
+@media (max-width: 1068px) {
+  .section-hero [data-tile-id="ipad"] .tile-content { margin-left: 311px; }
+}
+@media (max-width: 734px) {
+  .section-hero [data-tile-id="ipad"] .tile-content { margin-left: 0px; }
+}
+@media (min-width: 1069px) and (min-height: 776px) {
+  .section-hero [data-tile-id="ipad"] .tile-content { margin-left: 365px; }
+}
+@media (min-width: 735px) and (max-width: 1068px) and (min-height: 734px) {
+  .section-hero [data-tile-id="ipad"] .tile-content { margin-left: 343px; }
+}
+.endless-entertainment { background-color: rgb(245, 245, 247); padding-top: 53px; }
+@media (max-width: 1068px) {
+  .endless-entertainment { padding-top: 36px; }
+}
+@media (max-width: 734px) {
+  .section-hero [data-tile-id="iphone-family"] .tile-subhead { max-width: 250px; }
+}
+@media (max-width: 1068px) {
+  .section-promo [data-tile-id="iphone-family"] .tile-subhead { max-width: 250px; }
+}
+.section-hero [data-tile-id="ipad"] .tile-subhead { max-width: 430px; }
+@media (max-width: 1068px) {
+  .section-hero [data-tile-id="ipad"] .tile-subhead { max-width: 390px; }
+}
+@media (max-width: 734px) {
+  .section-hero [data-tile-id="ipad"] .tile-subhead { max-width: 290px; }
+}
+.section-promo [data-tile-id="ipad"] .tile-subhead { max-width: 330px; }
+@media (max-width: 1068px) {
+  .section-promo [data-tile-id="ipad"] .tile-subhead { max-width: 290px; }
+}
+@media (max-width: 1068px) {
+  .section-hero [data-tile-id="airpods-pro-3"] .tile-subhead { max-width: 280px; }
+}
+@media (max-width: 734px) {
+  .section-hero [data-tile-id="airpods-pro-3"] .tile-subhead { max-width: 220px; }
+}
+.section-promo [data-tile-id="airpods-pro-3"] .tile-subhead { max-width: 250px; }
+@media (max-width: 1068px) {
+  .section-promo [data-tile-id="airpods-pro-3"] .tile-subhead { max-width: 220px; }
+}
+@media (max-width: 734px) {
+  .section-hero [data-tile-id="apple-watch-series-12"] .tile-headline { max-width: 200px; }
+}
+@media (max-width: 734px) {
+  .section-hero [data-tile-id="apple-watch-series-12"] .tile-subhead { max-width: 245px; }
+}
+.section-promo [data-tile-id="apple-watch-series-12"] .tile-subhead { max-width: 330px; }
+@media (max-width: 1068px) {
+  .section-promo [data-tile-id="apple-watch-series-12"] .tile-subhead { max-width: 245px; }
+}
+.section-promo [data-tile-id="apple-watch-series-12"] .tile-headline { height: 49px; }
+@media (max-width: 1068px) {
+  .section-promo [data-tile-id="apple-watch-series-12"] .tile-headline { height: 41px; }
+}
+@media (max-width: 734px) {
+  .section-promo [data-tile-id="apple-watch-series-12"] .tile-headline { height: 41px; }
+}
+.section-promo [data-tile-id="ipad-air-m4"] .tile-headline { height: 49px; }
+@media (max-width: 1068px) {
+  .section-promo [data-tile-id="ipad-air-m4"] .tile-headline { height: 41px; }
+}
+@media (max-width: 734px) {
+  .section-promo [data-tile-id="ipad-air-m4"] .tile-headline { height: 41px; }
+}
+.section-promo [data-tile-id="apple-upgrade"] .tile-headline { height: 49px; }
+@media (max-width: 1068px) {
+  .section-promo [data-tile-id="apple-upgrade"] .tile-headline { height: 41px; }
+}
+@media (max-width: 734px) {
+  .section-promo [data-tile-id="apple-upgrade"] .tile-headline { height: 41px; }
+}
+.section-promo [data-tile-id="apple-card"] .tile-headline { max-width: 290px; }
+@media (max-width: 1068px) {
+  .section-promo [data-tile-id="apple-card"] .tile-headline { max-width: 260px; }
+}
+@media (max-width: 734px) {
+  .section-hero [data-tile-id="apple-card"] .tile-subhead { max-width: 260px; }
+}
+.section-promo [data-tile-id="apple-card"] .tile-subhead { max-width: 290px; }
+@media (max-width: 1068px) {
+  .section-promo [data-tile-id="apple-card"] .tile-subhead { max-width: 260px; }
+}
+.section-promo [data-tile-id="apple-card"] .tile-headline { height: 49px; }
+@media (max-width: 1068px) {
+  .section-promo [data-tile-id="apple-card"] .tile-headline { height: 41px; }
+}
+@media (max-width: 734px) {
+  .section-promo [data-tile-id="apple-card"] .tile-headline { height: 41px; }
+}

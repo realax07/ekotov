@@ -1,0 +1,11 @@
+{
+  "baseUrl": "https://www.apple.com/",
+  "stance": "normalize",
+  "viewports": {
+    "desktop": { "width": 1440, "height": 900 },
+    "mobile": { "width": 390, "height": 844, "isMobile": true, "deviceScaleFactor": 2 }
+  },
+  "pages": [
+    { "id": "home", "path": "/", "title": "Apple home" }
+  ]
+}

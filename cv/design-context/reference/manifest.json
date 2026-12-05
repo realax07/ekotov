@@ -1,0 +1,223 @@
+{
+  "generator": "wd-scan",
+  "layout": "context",
+  "source": "https://www.apple.com/",
+  "createdAt": "2026-12-05T12:17:55.123Z",
+  "plan": "plan.json",
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "isMobile": true,
+      "deviceScaleFactor": 2
+    }
+  },
+  "primaryViewport": "desktop",
+  "cssBundle": true,
+  "items": [
+    {
+      "id": "home",
+      "baseId": "home",
+      "kind": "page",
+      "group": "pages",
+      "title": "Apple home",
+      "viewport": "desktop",
+      "section": "",
+      "pagePath": "/",
+      "file": "index.html",
+      "screenshot": "index.jpg",
+      "sourceUrl": "https://www.apple.com/",
+      "size": null,
+      "placeholders": {
+        "image": 34,
+        "video": 2
+      }
+    },
+    {
+      "id": "home--mobile",
+      "baseId": "home",
+      "kind": "page",
+      "group": "pages",
+      "title": "Apple home",
+      "viewport": "mobile",
+      "section": "",
+      "pagePath": "/",
+      "file": "index--mobile.html",
+      "screenshot": "index--mobile.jpg",
+      "sourceUrl": "https://www.apple.com/",
+      "size": null,
+      "placeholders": {
+        "image": 34,
+        "video": 2
+      }
+    }
+  ],
+  "generated": [
+    "README.md",
+    "_catalog.html",
+    "_css/styles.css",
+    "_media/220x54-baf73873.png",
+    "_media/440x108-9ed404de.png",
+    "_media/appleicons-text-594a44ba.woff",
+    "_media/appleicons-text-6f146f69.eot",
+    "_media/appleicons-text-e9859084.ttf",
+    "_media/appleicons-thin-46b939ec.ttf",
+    "_media/appleicons-thin-5f3431c0.woff",
+    "_media/appleicons-thin-c4697ab9.eot",
+    "_media/appleicons-ultralight-0a2c88cc.ttf",
+    "_media/appleicons-ultralight-6136f4fd.woff",
+    "_media/appleicons-ultralight-d3d8e62e.eot",
+    "_media/hero-holiday-2026-yellow-e64inaqmrbue-la-6d45723a.jpg",
+    "_media/hero-holiday-2026-yellow-e64inaqmrbue-la-79eea3c4.jpg",
+    "_media/hero-holiday-2026-yellow-e64inaqmrbue-la-a80173e7.jpg",
+    "_media/hero-holiday-2026-yellow-e64inaqmrbue-la-e37d8901.jpg",
+    "_media/hero-holiday-2026-yellow-e64inaqmrbue-me-0cefcb31.jpg",
+    "_media/hero-holiday-2026-yellow-e64inaqmrbue-me-187cddda.jpg",
+    "_media/hero-holiday-2026-yellow-e64inaqmrbue-me-338dc2f7.jpg",
+    "_media/hero-holiday-2026-yellow-e64inaqmrbue-me-90dc3fe3.jpg",
+    "_media/hero-holiday-2026-yellow-e64inaqmrbue-sm-27f073af.jpg",
+    "_media/hero-holiday-2026-yellow-e64inaqmrbue-sm-467ff402.jpg",
+    "_media/logo-hero-light-d7t8cya4x26a-small-2x-e6e90f0b.png",
+    "_media/logo-hero-light-d7t8cya4x26a-small-a53f02a5.png",
+    "_media/promo-airpods-pro-3-e4755qofhnyq-large-2-94ee509d.jpg",
+    "_media/promo-airpods-pro-3-e4755qofhnyq-large-9c607cef.jpg",
+    "_media/promo-airpods-pro-3-e4755qofhnyq-medium--2500a589.jpg",
+    "_media/promo-airpods-pro-3-e4755qofhnyq-medium-cae13860.jpg",
+    "_media/promo-airpods-pro-3-e4755qofhnyq-small-2-df5fc6bb.jpg",
+    "_media/promo-airpods-pro-3-e4755qofhnyq-small-875b6dde.jpg",
+    "_media/promo-apple-card-d8xz4kd4evwy-large-2x-25656aee.jpg",
+    "_media/promo-apple-card-d8xz4kd4evwy-large-47cc645e.jpg",
+    "_media/promo-apple-card-d8xz4kd4evwy-medium-2x-a162b334.jpg",
+    "_media/promo-apple-card-d8xz4kd4evwy-medium-b0dc2f71.jpg",
+    "_media/promo-apple-card-d8xz4kd4evwy-small-2x-1b47c61e.jpg",
+    "_media/promo-apple-card-d8xz4kd4evwy-small-c10ca0ca.jpg",
+    "_media/promo-logo-apple-card-28vxrcexz0ia-large-551481a5.png",
+    "_media/promo-logo-apple-card-28vxrcexz0ia-large-5f4119cf.png",
+    "_media/promo-logo-apple-card-28vxrcexz0ia-mediu-30962e3c.png",
+    "_media/promo-logo-apple-card-28vxrcexz0ia-mediu-d18ec750.png",
+    "_media/promo-logo-apple-card-28vxrcexz0ia-small-b1546641.png",
+    "_media/promo-logo-apple-card-28vxrcexz0ia-small-b952da32.png",
+    "_media/promo-logo-apple-upgrade-lwuohffdzjem-la-30083924.png",
+    "_media/promo-logo-apple-upgrade-lwuohffdzjem-la-d2dc24ba.png",
+    "_media/promo-logo-apple-upgrade-lwuohffdzjem-me-826da01b.png",
+    "_media/promo-logo-apple-upgrade-lwuohffdzjem-me-efa9588f.png",
+    "_media/promo-logo-apple-upgrade-lwuohffdzjem-sm-826da01b.png",
+    "_media/promo-logo-apple-upgrade-lwuohffdzjem-sm-efa9588f.png",
+    "_media/promo-logo-apple-watch-series-12-eck6698-1502ed16.png",
+    "_media/promo-logo-apple-watch-series-12-eck6698-462b3535.png",
+    "_media/promo-logo-apple-watch-series-12-eck6698-8e6a9c82.png",
+    "_media/promo-logo-apple-watch-series-12-eck6698-ab6dc4ed.png",
+    "_media/promo-logo-ipad-air-dqdj4ni03quu-large-2-1756218f.png",
+    "_media/promo-logo-ipad-air-dqdj4ni03quu-large-aed55307.png",
+    "_media/promo-logo-ipad-air-dqdj4ni03quu-medium--083c0310.png",
+    "_media/promo-logo-ipad-air-dqdj4ni03quu-medium-b21b3ce9.png",
+    "_media/promo-logo-ipad-air-dqdj4ni03quu-small-2-083c0310.png",
+    "_media/promo-logo-ipad-air-dqdj4ni03quu-small-b21b3ce9.png",
+    "index--mobile.html",
+    "index--mobile.jpg",
+    "index.html",
+    "index.jpg"
+  ],
+  "contextGenerated": [
+    "GUIDE.md",
+    "assets/fonts/appleicons-text-594a44ba.woff",
+    "assets/fonts/appleicons-text-e9859084.ttf",
+    "assets/fonts/appleicons-thin-46b939ec.ttf",
+    "assets/fonts/appleicons-thin-5f3431c0.woff",
+    "assets/fonts/appleicons-ultralight-0a2c88cc.ttf",
+    "assets/fonts/appleicons-ultralight-6136f4fd.woff",
+    "assets/icons/airpods-6ljjmn.svg",
+    "assets/icons/aizv-rt-valsts-vai-re-iona-atl-2d5q4z.svg",
+    "assets/icons/ipad-1vcw6bi.svg",
+    "assets/icons/iphone-1qknbcx.svg",
+    "assets/icons/listen-now-best-songs-of-2026-vksyu4.svg",
+    "assets/icons/mac-528ow2.svg",
+    "assets/icons/play-endless-entertainment-gal-1minpsw.svg",
+    "assets/icons/search-apple-com-gq8nod.svg",
+    "assets/icons/shopping-bag-10qytxx.svg",
+    "assets/icons/store-iv7jny.svg",
+    "assets/icons/store-menu-9g06op.svg",
+    "assets/icons/support-c0wttd.svg",
+    "assets/icons/vision-1t7n2et.svg",
+    "assets/icons/watch-175q915.svg",
+    "assets/logos/logo-1.svg",
+    "assets/logos/logo-2.svg",
+    "assets/tokens.css",
+    "compositions/home.md",
+    "foundations.md",
+    "parts/buttons.md",
+    "parts/cards.md",
+    "parts/links.md"
+  ],
+  "sections": [
+    {
+      "folder": ".",
+      "path": "/",
+      "title": "Apple home",
+      "url": "https://www.apple.com/",
+      "parent": null,
+      "children": [],
+      "readme": "README.md",
+      "captured": true,
+      "counts": {
+        "pages": 2,
+        "states": 0,
+        "modals": 0,
+        "components": 0,
+        "css": 10,
+        "media": 57
+      }
+    }
+  ],
+  "hasSource": false,
+  "stats": {
+    "pages": 1,
+    "noise": {
+      "цвета текста": {
+        "variants": 10,
+        "for80": 5
+      },
+      "фоны": {
+        "variants": 18,
+        "for80": 4
+      },
+      "типографика": {
+        "variants": 11,
+        "for80": 5
+      },
+      "Кнопки": {
+        "variants": 12,
+        "for80": 6
+      },
+      "Поля ввода": {
+        "variants": 0,
+        "for80": 0
+      },
+      "Ссылки": {
+        "variants": 8,
+        "for80": 3
+      },
+      "Бейджи и метки": {
+        "variants": 0,
+        "for80": 0
+      },
+      "Карточки": {
+        "variants": 1,
+        "for80": 1
+      }
+    },
+    "parts": {
+      "buttons": 12,
+      "inputs": 0,
+      "links": 8,
+      "badges": 0,
+      "cards": 1
+    },
+    "icons": 14,
+    "fonts": 6
+  }
+}

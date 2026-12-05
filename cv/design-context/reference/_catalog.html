@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мокапы · https://www.apple.com/</title>
+<style>
+  :root { --bg:#f6f6f4; --fg:#1b1b1a; --muted:#6b6b66; --line:#e2e2dc; --card:#fff; --accent:#3b5bdb; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#151514; --fg:#ededea; --muted:#9a9a93; --line:#2c2c2a; --card:#1d1d1c; --accent:#8ea2ff; } }
+  * { box-sizing:border-box } body { margin:0; font:14px/1.5 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--fg); display:grid; grid-template-columns:260px 1fr; }
+  aside { position:sticky; top:0; height:100vh; overflow:auto; padding:20px 16px; border-right:1px solid var(--line) }
+  aside a { display:block; color:var(--accent); text-decoration:none; padding:2px 0; padding-left:calc(var(--depth) * 14px) }
+  main { padding:0 24px 40px; min-width:0 } header { padding:24px 0 8px } h1 { margin:0 0 4px; font-size:20px } .muted, header p { color:var(--muted); margin:0 }
+  section { padding:16px 0; border-top:1px solid var(--line) } h2 { font-size:16px; margin:8px 0 12px } h2 code { font-weight:400 } h2 a { font-size:12px; font-weight:400; color:var(--accent) }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:16px }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; display:flex; flex-direction:column }
+  .thumb { display:flex; align-items:flex-start; justify-content:center; height:170px; overflow:hidden; padding:8px; background:repeating-conic-gradient(var(--line) 0 25%, transparent 0 50%) 0 0/16px 16px }
+  .thumb img { max-width:100%; height:auto } .thumb span { margin:auto; color:var(--muted) }
+  .meta { padding:10px 12px; display:flex; flex-direction:column; gap:2px; min-width:0 } .meta a { color:inherit; text-decoration:none }
+  code { font:12px ui-monospace,monospace; color:var(--muted); overflow-wrap:anywhere } small { color:var(--muted) }
+  .swatches { display:flex; flex-wrap:wrap; gap:8px } .sw { width:110px; font-size:11px } .sw i { display:block; height:36px; border-radius:6px; border:1px solid var(--line) }
+  @media (max-width: 760px) { body { grid-template-columns:1fr } aside { position:static; height:auto; border-right:0; border-bottom:1px solid var(--line) } }
+</style>
+</head>
+<body>
+<aside>
+  <b>Разделы</b>
+  <a href="#s-root" style="--depth:0">/ главная</a>
+  <a href="#tokens" style="--depth:0">Токены</a>
+</aside>
+<main>
+<header><h1>Мокапы сайта</h1><p>https://www.apple.com/ · 2 снимков · 1 разделов · 2026-12-05T12:17:55.123Z</p></header>
+<section id="s-root" style="--depth:0">
+    <h2>Apple home <code>/</code> <a href="README.md">README</a></h2>
+    <div class="grid">
+      <article class="card">
+        <a class="thumb" href="index.html" target="_blank"><img loading="lazy" src="index.jpg" alt=""></a>
+        <div class="meta">
+          <a href="index.html" target="_blank"><b>Apple home</b></a>
+          <code>index.html</code>
+          <small>page · desktop</small>
+        </div>
+      </article>
+      <article class="card">
+        <a class="thumb" href="index--mobile.html" target="_blank"><img loading="lazy" src="index--mobile.jpg" alt=""></a>
+        <div class="meta">
+          <a href="index--mobile.html" target="_blank"><b>Apple home</b></a>
+          <code>index--mobile.html</code>
+          <small>page · mobile</small>
+        </div>
+      </article></div>
+  </section>
+<section id="tokens" style="--depth:0">
+  <h2>Токены</h2>
+  <div class="swatches"><div class="sw"><i style="background:rgb(51, 51, 54)"></i><code>rgb(51, 51, 54)</code> ×219</div><div class="sw"><i style="background:rgba(0, 0, 0, 0.72)"></i><code>rgba(0, 0, 0, 0.72)</code> ×73</div><div class="sw"><i style="background:rgb(110, 110, 115)"></i><code>rgb(110, 110, 115)</code> ×33</div><div class="sw"><i style="background:rgb(245, 245, 247)"></i><code>rgb(245, 245, 247)</code> ×30</div><div class="sw"><i style="background:rgb(0, 0, 0)"></i><code>rgb(0, 0, 0)</code> ×19</div><div class="sw"><i style="background:rgb(0, 102, 204)"></i><code>rgb(0, 102, 204)</code> ×18</div><div class="sw"><i style="background:rgb(29, 29, 31)"></i><code>rgb(29, 29, 31)</code> ×17</div><div class="sw"><i style="background:rgba(0, 0, 0, 0.8)"></i><code>rgba(0, 0, 0, 0.8)</code> ×14</div><div class="sw"><i style="background:rgba(0, 0, 0, 0.88)"></i><code>rgba(0, 0, 0, 0.88)</code> ×12</div><div class="sw"><i style="background:rgba(0, 0, 0, 0.56)"></i><code>rgba(0, 0, 0, 0.56)</code> ×11</div><div class="sw"><i style="background:rgb(255, 255, 255)"></i><code>rgb(255, 255, 255)</code> ×10</div><div class="sw"><i style="background:rgb(41, 151, 255)"></i><code>rgb(41, 151, 255)</code> ×1</div><div class="sw"><i style="background:rgba(255, 255, 255, 0.8)"></i><code>rgba(255, 255, 255, 0.8)</code> ×14</div><div class="sw"><i style="background:rgb(0, 113, 227)"></i><code>rgb(0, 113, 227)</code> ×9</div><div class="sw"><i style="background:rgb(250, 250, 252)"></i><code>rgb(250, 250, 252)</code> ×2</div><div class="sw"><i style="background:rgba(232, 232, 237, 0.4)"></i><code>rgba(232, 232, 237, 0.4)</code> ×1</div><div class="sw"><i style="background:rgb(130, 39, 4)"></i><code>rgb(130, 39, 4)</code> ×1</div><div class="sw"><i style="background:rgba(66, 66, 69, 0.72)"></i><code>rgba(66, 66, 69, 0.72)</code> ×1</div><div class="sw"><i style="background:rgba(210, 210, 215, 0.64)"></i><code>rgba(210, 210, 215, 0.64)</code> ×1</div><div class="sw"><i style="background:rgb(165, 184, 195)"></i><code>rgb(165, 184, 195)</code> ×1</div><div class="sw"><i style="background:rgb(244, 248, 251)"></i><code>rgb(244, 248, 251)</code> ×1</div><div class="sw"><i style="background:rgb(12, 13, 2)"></i><code>rgb(12, 13, 2)</code> ×1</div><div class="sw"><i style="background:rgb(116, 36, 181)"></i><code>rgb(116, 36, 181)</code> ×1</div><div class="sw"><i style="background:rgb(159, 198, 244)"></i><code>rgb(159, 198, 244)</code> ×1</div><div class="sw"><i style="background:rgb(123, 129, 239)"></i><code>rgb(123, 129, 239)</code> ×1</div><div class="sw"><i style="background:rgb(18, 70, 196)"></i><code>rgb(18, 70, 196)</code> ×1</div><div class="sw"><i style="background:rgb(31, 15, 15)"></i><code>rgb(31, 15, 15)</code> ×1</div><div class="sw"><i style="background:rgb(39, 46, 69)"></i><code>rgb(39, 46, 69)</code> ×1</div></div>
+  <div style="font-family:&quot;SF Pro Text&quot;, &quot;SF Pro Icons&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;margin:6px 0">Съешь же ещё этих мягких булок — <code>&quot;SF Pro Text&quot;, &quot;SF Pro Icons&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif</code></div><div style="font-family:&quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;margin:6px 0">Съешь же ещё этих мягких булок — <code>&quot;SF Pro Display&quot;, &quot;SF Pro Icons&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif</code></div><div style="font-family:&quot;SF Pro Text&quot;, &quot;Myriad Set Pro&quot;, &quot;SF Pro Icons&quot;, &quot;Apple Legacy Chevron&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;margin:6px 0">Съешь же ещё этих мягких булок — <code>&quot;SF Pro Text&quot;, &quot;Myriad Set Pro&quot;, &quot;SF Pro Icons&quot;, &quot;Apple Legacy Chevron&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif</code></div><div style="font-family:&quot;SF Pro Text&quot;, &quot;Myriad Set Pro&quot;, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro Icons&quot;, &quot;Apple Legacy Icons&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;margin:6px 0">Съешь же ещё этих мягких булок — <code>&quot;SF Pro Text&quot;, &quot;Myriad Set Pro&quot;, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;SF Pro Icons&quot;, &quot;Apple Legacy Icons&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif</code></div>
+</section>
+</main>
+</body>
+</html>

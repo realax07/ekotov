@@ -300,6 +300,46 @@
   </div>
 </section>
 
+<section class="case" id="ekotovwiki" aria-labelledby="ekotovwiki-title">
+  <div class="container">
+    <div class="case-head" data-reveal>
+      <h2 class="h-section" id="ekotovwiki-title">ekotov-wiki</h2>
+    </div>
+    <p class="body" data-reveal>Сайт-база знаний, на&nbsp;котором я&nbsp;обкатал полный цикл фабрики: редизайн по&nbsp;направлению «Доска и&nbsp;поток», десять разделов — от&nbsp;канбана до&nbsp;видео — и&nbsp;тёмная тема по&nbsp;тумблеру.</p>
+    <ul class="case-facts" role="list" aria-label="Масштаб ekotov-wiki" data-reveal>
+      <li class="fact"><span class="fv h-section">10</span><span class="fk caption">разделов: доска, wiki, галерея, видео, игры и&nbsp;др.</span></li>
+      <li class="fact"><span class="fv h-section">850</span><span class="fk caption">автотестов — полный сериал PASS</span></li>
+      <li class="fact"><span class="fv h-section">2</span><span class="fk caption">темы: тёмная по&nbsp;умолчанию, светлая по&nbsp;тумблеру</span></li>
+      <li class="fact"><span class="fv h-section">4</span><span class="fk caption">формата в&nbsp;галерее: jpg, png, webp, gif</span></li>
+    </ul>
+    <div class="case-tech" data-reveal>
+      <h3 class="card-title">Технический масштаб</h3>
+      <dl class="tech-facts caption">
+        <div><dt>Контур</dt><dd>7 контейнеров: ядро + search + images + video + weather + backup + nginx</dd></div>
+        <div><dt>Код</dt><dd>~35 тыс. строк: Python 9,5k · JavaScript 13k · CSS 7,8k · Jinja-шаблоны</dd></div>
+        <div><dt>Модули</dt><dd>36 ES-модулей фронтенда · 51 модуль Python · 10 Jinja-шаблонов страниц</dd></div>
+        <div><dt>Тесты</dt><dd>846 автотестов в 122 файлах — полный сериал на каноническом контуре</dd></div>
+        <div><dt>Разделы</dt><dd>Доска · Wiki (редактор + версии) · Галерея · Видео · Игры · Погода · Мониторинг · Настройки</dd></div>
+        <div><dt>Видео</dt><dd>Загрузка любого формата — фоновый воркер конвертирует в&nbsp;mp4 с&nbsp;превью-кадром</dd></div>
+        <div><dt>Галерея</dt><dd>jpg / png / webp / gif, категории, теги, лайтбокс с&nbsp;комментариями</dd></div>
+        <div class="tech-stack"><dt>Стек</dt><dd>FastAPI · Jinja2 · JavaScript (ES-модули) · SQLite · nginx · OpenSearch</dd></div>
+      </dl>
+    </div>
+    <div class="case-actions" data-reveal>
+      <a class="btn-ghost-b" href="https://github.com/realax07/ekotov-wiki" target="_blank" rel="noopener">Репозиторий ›</a>
+    </div>
+  </div>
+
+  <div class="fan-band">
+    <div class="fan-wrap dark-img" data-reveal>
+      <img class="f1" src="assets/projects/dark-gallery.png" alt="Галерея в тёмной теме">
+      <img class="f2" src="assets/projects/ew-wiki-edit.png" alt="Редактор wiki-страницы в тёмной теме">
+      <img class="f3" src="assets/projects/dark-board.png" alt="Канбан доски задач">
+    </div>
+    <p class="fan-caption">Канбан · редактор wiki · галерея в тёмной теме</p>
+  </div>
+</section>
+
 <!-- Остальные проекты -->
 <section class="others" id="others">
   <div class="container">
@@ -313,11 +353,6 @@
       <div class="row" data-reveal>
         <div class="card-title">game-hub · Манчкин</div>
         <div class="body">Игровой хаб из&nbsp;семи игр; манчкин — со&nbsp;своим движком и&nbsp;музыкой, прямо в&nbsp;браузере</div>
-        <div class="soon">разбор готовится</div>
-      </div>
-      <div class="row" data-reveal>
-        <div class="card-title">ekotov-wiki</div>
-        <div class="body">Сайт с&nbsp;базой знаний, на&nbsp;котором я&nbsp;проверил, как фабрика справляется с&nbsp;редизайном.</div>
         <div class="soon">разбор готовится</div>
       </div>
       <div class="row" data-reveal>
