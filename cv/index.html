@@ -200,8 +200,11 @@
     .h-section { font-size: 32px; line-height: 36px; }
     .nav-links { display: none; }
     .burger { display: block; }
-    .fan-mini { height: 190px; }
-    .fan-mini img { width: 92%; }
+    .fan-mini { height: auto; display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+      gap: 12px; margin: 20px -22px 8px; padding: 0 22px 6px; }
+    .fan-mini img { position: static; transform: none !important; flex: 0 0 82%;
+      scroll-snap-align: center; margin: 0; }
+    .proj:hover .fan-mini img { transform: none !important; }
     .proj-grid { grid-template-columns: 1fr; }
     .proj-wide { grid-column: span 1; }
     .mentor-grid { grid-template-columns: 1fr; }

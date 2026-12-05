@@ -149,8 +149,12 @@
     .nav-links { display: none; }
     .burger { display: block; }
     @keyframes rise { to { opacity: 1; transform: none; } }
-    .fan-wrap { height: 400px; }
-    .fan-wrap img { width: 74%; }
+    /* Веер → гармошка: свайп-лента */
+    .fan-wrap { height: auto; max-width: none; display: flex; overflow-x: auto;
+      scroll-snap-type: x mandatory; gap: 14px; margin: 50px -22px 30px; padding: 0 22px 8px; }
+    .fan-wrap img { position: static; transform: none !important; flex: 0 0 88%;
+      scroll-snap-align: center; margin: 0; }
+    .fan-wrap:hover img { transform: none !important; }
     .case-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     .fact { padding-inline: 16px; }
     .tech-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
