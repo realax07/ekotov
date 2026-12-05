@@ -200,11 +200,12 @@
     .h-section { font-size: 32px; line-height: 36px; }
     .nav-links { display: none; }
     .burger { display: block; }
-    .fan-mini { height: auto; display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
-      gap: 12px; margin: 20px -22px 8px; padding: 0 22px 6px; }
-    .fan-mini img { position: static; transform: none !important; flex: 0 0 82%;
-      scroll-snap-align: center; margin: 0; }
-    .proj:hover .fan-mini img { transform: none !important; }
+    .fan-mini { height: auto; padding: 0 18px; }
+    .fan-mini img { position: relative; left: auto; top: auto; width: 100%; }
+    .fan-mini img + img { margin-top: -70px; }
+    .fan-mini .f1 { transform: translateX(-8px); -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 96%); mask-image: linear-gradient(180deg, #000 55%, transparent 96%); }
+    .fan-mini .f2 { transform: translateX(10px); width: 94%; margin-left: auto; z-index: 2; }
+    .fan-mini .f3 { transform: translateX(-6px); z-index: 3; }
     .proj-grid { grid-template-columns: 1fr; }
     .proj-wide { grid-column: span 1; }
     .mentor-grid { grid-template-columns: 1fr; }

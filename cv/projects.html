@@ -149,12 +149,13 @@
     .nav-links { display: none; }
     .burger { display: block; }
     @keyframes rise { to { opacity: 1; transform: none; } }
-    /* Веер → гармошка: свайп-лента */
-    .fan-wrap { height: auto; max-width: none; display: flex; overflow-x: auto;
-      scroll-snap-type: x mandatory; gap: 14px; margin: 50px -22px 30px; padding: 0 22px 8px; }
-    .fan-wrap img { position: static; transform: none !important; flex: 0 0 88%;
-      scroll-snap-align: center; margin: 0; }
-    .fan-wrap:hover img { transform: none !important; }
+    /* Веер → гармошка: вертикальный зигзаг, всё внутри фрейма */
+    .fan-wrap { height: auto; max-width: none; padding: 0 18px; }
+    .fan-wrap img { position: relative; left: auto; top: auto; width: 100%; }
+    .fan-wrap img + img { margin-top: -95px; }
+    .fan-wrap .f1 { transform: translateX(-10px); -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 96%); mask-image: linear-gradient(180deg, #000 55%, transparent 96%); }
+    .fan-wrap .f2 { transform: translateX(12px); width: 94%; margin-left: auto; z-index: 2; }
+    .fan-wrap .f3 { transform: translateX(-8px); z-index: 3; }
     .case-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     .fact { padding-inline: 16px; }
     .tech-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
