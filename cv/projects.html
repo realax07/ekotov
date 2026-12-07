@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Проекты — Егор Котов</title>
-<meta name="description" content="Проекты Егора Котова: мультиагентная фабрика разработки, СберАвтошкола, 3D-тренажёр ПДД, game-hub с манчкином, child_bot, ekotov-wiki.">
+<meta name="description" content="Проекты Егора Котова: мультиагентная фабрика разработки, СберАвтошкола, 3D-тренажёр ПДД, «Манчкин — Подземная таверна», child_bot, ekotov-wiki.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1d1f'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='%23fff' text-anchor='middle'%3EЕК%3C/text%3E%3C/svg%3E">
 <style>
   /* Токены из wd-scan: apple.com */
@@ -127,6 +127,11 @@
   .tech-facts dd { color: var(--glyph-secondary); margin-top: 4px; }
   .tech-stack { grid-column: 1 / -1; }
   .case-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+  .case-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 40px 0; }
+  .case-gallery figure:first-child { grid-column: 1 / -1; }
+  .case-gallery a { display: block; border-radius: 12px; }
+  .case-gallery img { display: block; width: 100%; height: auto; border-radius: inherit; }
+  .case-gallery figcaption { margin-top: 8px; color: var(--glyph-secondary); }
   .case > .container > h3 { font-family: var(--font-display); font-size: 28px; font-weight: 600; line-height: 32px; margin-top: 60px; }
   .case p.body { margin-top: 20px; max-width: 700px; }
   .pages-list { margin-top: 26px; }
@@ -165,6 +170,7 @@
     .fan-band .fan-caption { margin-top: 16px; }
     .case-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     .fact { padding-inline: 16px; }
+    .case-gallery { grid-template-columns: 1fr; }
     .tech-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
     .pages-list .t { min-width: 130px; }
     .pages-list .row { flex-wrap: wrap; }
@@ -340,6 +346,62 @@
   </div>
 </section>
 
+<section class="case" id="manchkin" aria-labelledby="manchkin-title">
+  <div class="container">
+    <div class="case-head" data-reveal>
+      <h2 class="h-section" id="manchkin-title">Манчкин — Подземная таверна</h2>
+    </div>
+    <p class="body" data-reveal>Фанатская браузерная карточная игра. Можно сыграть против ботов, собрать компанию за&nbsp;одним экраном или создать сетевое лобби. Разработал игровой движок, который ведёт партию от&nbsp;раздачи до&nbsp;боя и&nbsp;учитывает эффекты карт, экипировку и&nbsp;вмешательство других игроков.</p>
+    <ul class="case-facts" role="list" aria-label="Масштаб игры" data-reveal>
+      <li class="fact"><span class="fv h-section">1–5</span><span class="fk caption">мест за игровым столом</span></li>
+      <li class="fact"><span class="fv h-section">62</span><span class="fk caption">набора на выбор</span></li>
+      <li class="fact"><span class="fv h-section">601</span><span class="fk caption">карта в игровом каталоге</span></li>
+      <li class="fact"><span class="fv h-section">10</span><span class="fk caption">профилей поведения ботов</span></li>
+    </ul>
+
+    <div class="case-gallery">
+      <figure data-reveal>
+        <a href="assets/projects/manchkin/table.jpg" target="_blank" rel="noopener" aria-label="Открыть полный снимок игрового стола">
+          <img src="assets/projects/manchkin/table.jpg" width="1440" height="900" loading="lazy" alt="Игровой стол с открытой дверью, картой монстра и журналом действий">
+        </a>
+        <figcaption class="caption">Бой после открытия двери. Слева параметры персонажа, справа журнал событий.</figcaption>
+      </figure>
+      <figure data-reveal>
+        <a href="assets/projects/manchkin/lobby.jpg" target="_blank" rel="noopener" aria-label="Открыть полный снимок настройки партии">
+          <img src="assets/projects/manchkin/lobby.jpg" width="1440" height="900" loading="lazy" alt="Настройка новой партии с выбором игроков, ботов и наборов карт">
+        </a>
+        <figcaption class="caption">Настройка партии и выбор колоды.</figcaption>
+      </figure>
+      <figure data-reveal>
+        <a href="assets/projects/manchkin/cards.jpg" target="_blank" rel="noopener" aria-label="Открыть полный снимок альбома карт">
+          <img src="assets/projects/manchkin/cards.jpg" width="1440" height="900" loading="lazy" alt="Альбом карт с поиском, фильтром по набору и иллюстрациями">
+        </a>
+        <figcaption class="caption">Альбом карт с поиском и фильтром по набору.</figcaption>
+      </figure>
+    </div>
+
+    <div class="case-tech" data-reveal>
+      <h3 class="card-title">Технический масштаб</h3>
+      <dl class="tech-facts caption">
+        <div><dt>Код приложения</dt><dd>8,6 тыс. строк</dd></div>
+        <div><dt>Модули</dt><dd>58 браузерных и&nbsp;2 серверных модуля JavaScript</dd></div>
+        <div><dt>Автотесты</dt><dd>314 тестов движка, интерфейса и&nbsp;сетевых лобби</dd></div>
+        <div class="tech-stack"><dt>Стек</dt><dd>Node.js · JavaScript ES modules · HTML/CSS · Web Audio API · localStorage</dd></div>
+      </dl>
+    </div>
+
+    <h3 data-reveal>Что внутри.</h3>
+    <div class="pages-list" data-reveal>
+      <div class="row"><span class="t">Правила боя</span><span class="d">Движок рассчитывает силу сторон и&nbsp;эффекты карт. Можно позвать помощника, вмешаться в&nbsp;чужой бой или попытаться сбежать.</span></div>
+      <div class="row"><span class="t">Сетевые лобби</span><span class="d">Открытые столы и&nbsp;комнаты с&nbsp;паролем. Участники видят свою руку и&nbsp;общий стол, а&nbsp;после перезагрузки вкладки соединение восстанавливается.</span></div>
+      <div class="row"><span class="t">Боты и звук</span><span class="d">Боты подбирают экипировку и&nbsp;решают, когда помочь или помешать сопернику. Музыка и&nbsp;звуковые эффекты меняются по&nbsp;ходу партии.</span></div>
+    </div>
+    <div class="case-actions" data-reveal>
+      <a class="btn-ghost-b" href="https://github.com/realax07/manchkin" target="_blank" rel="noopener">Репозиторий игры ›</a>
+    </div>
+  </div>
+</section>
+
 <!-- Остальные проекты -->
 <section class="others" id="others">
   <div class="container">
@@ -348,11 +410,6 @@
       <div class="row" data-reveal>
         <div class="card-title">AI-фабрика разработки</div>
         <div class="body">Инструмент, который я&nbsp;создал для разработки продуктов с&nbsp;AI-агентами, от&nbsp;первой версии до&nbsp;выпуска обновлений.</div>
-        <div class="soon">разбор готовится</div>
-      </div>
-      <div class="row" data-reveal>
-        <div class="card-title">game-hub · Манчкин</div>
-        <div class="body">Игровой хаб из&nbsp;семи игр; манчкин — со&nbsp;своим движком и&nbsp;музыкой, прямо в&nbsp;браузере</div>
         <div class="soon">разбор готовится</div>
       </div>
       <div class="row" data-reveal>
