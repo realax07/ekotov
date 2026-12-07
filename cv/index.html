@@ -118,6 +118,17 @@
   .hero .meta { margin-top: 56px; font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: rgba(255,255,255,0.48); }
   .hero .meta-cert { margin-top: 10px; color: rgba(255,255,255,0.72); }
   .mentor-tile .cred { margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.14); font-size: 12px; line-height: 16px; letter-spacing: -0.12px; color: rgba(255,255,255,0.48); }
+  .cred.cred-link { display: block; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid rgba(255,255,255,0.14); padding: 14px 0 0; margin-top: 16px; font: inherit; letter-spacing: -0.12px; color: rgba(255,255,255,0.64); cursor: pointer; transition: color 0.25s var(--ease); }
+  .cred.cred-link:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+  .foot-cert { background: none; border: 0; padding: 0; font: inherit; letter-spacing: inherit; color: inherit; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; transition: color 0.25s var(--ease); }
+  .foot-cert:hover { color: var(--accent, #0066cc); }
+  .cert-modal { position: fixed; inset: 0; z-index: 120; display: none; align-items: center; justify-content: center; padding: 4vh 16px; background: rgba(0,0,0,0.62); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  .cert-modal.open { display: flex; }
+  .cert-figure { margin: 0; max-width: min(920px, 94vw); max-height: 92vh; display: flex; }
+  .cert-figure img { max-width: 100%; max-height: 92vh; width: auto; height: auto; border-radius: 10px; box-shadow: 0 24px 80px rgba(0,0,0,0.55); }
+  .cert-close { position: fixed; top: 18px; right: 22px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.16); color: #fff; font-size: 22px; line-height: 1; cursor: pointer; transition: background 0.25s var(--ease); }
+  .cert-close:hover { background: rgba(255,255,255,0.3); }
+  body.cert-lock { overflow: hidden; }
   .staged > * { opacity: 0; transform: translateY(18px); animation: rise 0.7s var(--ease) forwards; }
   .staged > *:nth-child(1) { animation-delay: 0.05s; }
   .staged > *:nth-child(2) { animation-delay: 0.18s; }
@@ -258,7 +269,7 @@
         <a class="cta-lg btn-ghost-w" href="#services">Чем могу помочь ›</a>
       </div>
       <div class="meta">Москва · Работаю удалённо</div>
-      <div class="meta meta-cert">Сертифицированный ментор — ICF CCE, программа «Mentoring», 24 ак. часа</div>
+      <div class="meta meta-cert">Сертифицированный ментор — ICF CCE</div>
     </div>
     <div class="hero-photo"><img src="assets/egor.webp" alt="Егор Котов — выступление"></div>
   </div>
@@ -283,7 +294,7 @@
         <h3 class="who">AI-менторинг</h3>
         <div class="for">Для специалистов</div>
         <p>Разбираем ваши рабочие задачи. Подбираем инструменты, учимся формулировать задачи для AI, работать с&nbsp;агентами и&nbsp;проверять их&nbsp;результат.</p>
-        <div class="cred">Сертификат ICF CCE · Mentoring, 24 ч (2026)</div>
+        <button type="button" class="cred cred-link" data-cert-open>Сертификат ICF CCE — Mentoring (2026)</button>
       </article>
       <article class="mentor-tile" id="ai-consulting" data-reveal>
         <div class="glyph" aria-hidden="true">◎</div>
@@ -406,9 +417,16 @@
         <a href="#ai-development">Разработка через AI-фабрику</a>
       </div>
     </div>
-    <div class="foot-legal">© 2026 Егор Котов · Сертификат ICF CCE — «Mentoring», 24 ак. часа. Дизайн-система — по замерам apple.com (wd-scan).</div>
+    <div class="foot-legal">© 2026 Егор Котов · <button type="button" class="foot-cert" data-cert-open>Сертификат ICF CCE — «Mentoring»</button>. Дизайн-система — по замерам apple.com (wd-scan).</div>
   </div>
 </footer>
+
+<div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-label="Сертификат ICF CCE — Mentoring">
+  <button type="button" class="cert-close" data-cert-close aria-label="Закрыть">×</button>
+  <figure class="cert-figure">
+    <img src="assets/certificate-icf-cce.webp" alt="Сертификат ICF CCE — программа Mentoring, Global Coaching International University, Егор Котов" loading="lazy">
+  </figure>
+</div>
 
 <script>
   // Тема: .theme-dark из скана apple.com
@@ -442,6 +460,22 @@
   } else {
     revealEls.forEach((el) => el.classList.add('in'));
   }
+</script>
+
+<script>
+  // Модалка сертификата
+  const certModal = document.getElementById('certModal');
+  document.querySelectorAll('[data-cert-open]').forEach((el) => {
+    el.addEventListener('click', () => {
+      certModal.classList.add('open');
+      document.body.classList.add('cert-lock');
+    });
+  });
+  const closeCert = () => { certModal.classList.remove('open'); document.body.classList.remove('cert-lock'); };
+  certModal.addEventListener('click', (e) => {
+    if (e.target === certModal || e.target.closest('[data-cert-close]')) closeCert();
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && certModal.classList.contains('open')) closeCert(); });
 </script>
 
 </body>
