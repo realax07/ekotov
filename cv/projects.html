@@ -132,6 +132,8 @@
   .case-gallery a { display: block; border-radius: 12px; }
   .case-gallery img { display: block; width: 100%; height: auto; border-radius: inherit; }
   .case-gallery figcaption { margin-top: 8px; color: var(--glyph-secondary); }
+  .case .caption a { color: var(--link); text-decoration: none; }
+  .case .caption a:is(:hover, :focus-visible) { text-decoration: underline; }
   .case > .container > h3 { font-family: var(--font-display); font-size: 28px; font-weight: 600; line-height: 32px; margin-top: 60px; }
   .case p.body { margin-top: 20px; max-width: 700px; }
   .pages-list { margin-top: 26px; }
@@ -281,24 +283,66 @@
     <div class="case-head" data-reveal>
       <h2 class="h-section" id="pdd-game-title">3D-тренажёр ПДД</h2>
     </div>
-    <p class="body" data-reveal>Браузерный тренажёр с&nbsp;Москвой в&nbsp;миниатюре. Можно ездить по&nbsp;городу со&nbsp;светофорами, трамваями и&nbsp;переездами или отрабатывать ситуации из&nbsp;каталога. После попытки тренажёр объясняет ошибки с&nbsp;указанием пунктов ПДД и&nbsp;сохраняет результаты в&nbsp;статистике.</p>
+    <p class="body" data-reveal>Браузерный 3D-тренажёр для практики ПДД. В&nbsp;свободной поездке ситуации возникают по&nbsp;ходу маршрута, а&nbsp;в&nbsp;каталоге можно выбрать конкретный манёвр и&nbsp;повторить его за&nbsp;рулём или разобрать решение.</p>
     <ul class="case-facts" role="list" aria-label="Масштаб 3D-тренажёра ПДД" data-reveal>
-      <li class="fact"><span class="fv h-section">47</span><span class="fk caption">упражнений за&nbsp;рулём</span></li>
+      <li class="fact"><span class="fv h-section">50</span><span class="fk caption">упражнений за&nbsp;рулём</span></li>
       <li class="fact"><span class="fv h-section">167</span><span class="fk caption">разборов дорожных решений</span></li>
-      <li class="fact"><span class="fv h-section">90</span><span class="fk caption">перекрёстков со светофорами</span></li>
-      <li class="fact"><span class="fv h-section">176</span><span class="fk caption">дорожных участков на&nbsp;карте</span></li>
+      <li class="fact"><span class="fv h-section">389</span><span class="fk caption">перекрёстков со светофорами</span></li>
+      <li class="fact"><span class="fv h-section">380</span><span class="fk caption">улиц на карте города</span></li>
     </ul>
+
+    <div class="case-gallery">
+      <figure data-reveal>
+        <a href="assets/projects/pdd-game/drive.jpg" target="_blank" rel="noopener" aria-label="Открыть полный снимок свободной поездки">
+          <img src="assets/projects/pdd-game/drive.jpg" width="1440" height="900" loading="lazy" alt="Автомобиль перед перекрёстком, панель управления и мини-карта">
+        </a>
+        <figcaption class="caption">Свободная езда по городу. На экране видны приборы и мини-карта.</figcaption>
+      </figure>
+      <figure data-reveal>
+        <a href="assets/projects/pdd-game/map.jpg" target="_blank" rel="noopener" aria-label="Открыть полный снимок карты города">
+          <img src="assets/projects/pdd-game/map.jpg" width="1440" height="900" loading="lazy" alt="Карта Москвы в миниатюре с дорогами, районами и ориентирами">
+        </a>
+        <figcaption class="caption">Карта города с ориентирами и дорожными объектами.</figcaption>
+      </figure>
+      <figure data-reveal>
+        <a href="assets/projects/pdd-game/catalog.jpg" target="_blank" rel="noopener" aria-label="Открыть полный снимок каталога ситуаций">
+          <img src="assets/projects/pdd-game/catalog.jpg" width="1440" height="900" loading="lazy" alt="Каталог упражнений с фильтрами по теме и формату">
+        </a>
+        <figcaption class="caption">Каталог с фильтрами и поиском по пункту ПДД.</figcaption>
+      </figure>
+      <figure data-reveal>
+        <a href="assets/projects/pdd-game/review.jpg" target="_blank" rel="noopener" aria-label="Открыть полный снимок разбора ошибки">
+          <img src="assets/projects/pdd-game/review.jpg" width="1440" height="900" loading="lazy" alt="Разбор вынужденной остановки с ответом игрока, правильным вариантом и объяснением">
+        </a>
+        <figcaption class="caption">Разбор ошибки с правильным ответом и объяснением правила.</figcaption>
+      </figure>
+      <figure data-reveal>
+        <a href="assets/projects/pdd-game/stats.jpg" target="_blank" rel="noopener" aria-label="Открыть полный снимок статистики">
+          <img src="assets/projects/pdd-game/stats.jpg" width="1440" height="900" loading="lazy" alt="Статистика пробных попыток, сводка по правилам и кнопка повторной отработки">
+        </a>
+        <figcaption class="caption">Статистика пробных попыток с переходом к повторной отработке.</figcaption>
+      </figure>
+    </div>
+    <p class="caption" data-reveal>Адаптированные модели автомобилей из <a href="https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5">Generic Passenger Car Pack</a> от Comrade1280, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+
     <div class="case-tech" data-reveal>
       <h3 class="card-title">Технический масштаб</h3>
       <dl class="tech-facts caption">
-        <div><dt>Код приложения</dt><dd>7,3 тыс. строк</dd></div>
-        <div><dt>Модули игры и сервера</dt><dd>34 модуля JavaScript</dd></div>
+        <div><dt>Код приложения</dt><dd>8,1 тыс. строк</dd></div>
+        <div><dt>Модули игры и сервера</dt><dd>36 модулей JavaScript</dd></div>
         <div><dt>Компоненты Godot</dt><dd>6 скриптов и 1 шейдер</dd></div>
-        <div><dt>Автотесты</dt><dd>94 теста Node.js и&nbsp;2 тестовых скрипта Godot</dd></div>
+        <div><dt>Автотесты</dt><dd>102 теста Node.js и&nbsp;2 тестовых скрипта Godot</dd></div>
         <div><dt>Спецификации</dt><dd>2 документа · ТЗ и&nbsp;контракт интеграции</dd></div>
         <div><dt>Поставка</dt><dd>Первая рабочая сборка</dd></div>
         <div class="tech-stack"><dt>Стек</dt><dd>Godot&nbsp;4.6 · GDScript · JavaScript · WebAssembly · Node.js · SQLite</dd></div>
       </dl>
+    </div>
+    <h3 data-reveal>Что внутри.</h3>
+    <div class="pages-list" data-reveal>
+      <div class="row"><span class="t">Москва в миниатюре</span><span class="d">Около 120&nbsp;км дорог с&nbsp;трамвайными маршрутами, переходами и&nbsp;переездами. Ситуации возникают по&nbsp;маршруту, а&nbsp;при их&nbsp;подборе учитываются прошлые попытки.</span></div>
+      <div class="row"><span class="t">Упражнения за рулём</span><span class="d">Тренажёр проверяет, где водитель остановился у&nbsp;стоп-линии и&nbsp;уступил&nbsp;ли на&nbsp;переходе или при выезде из&nbsp;двора. Можно повторить упражнение с&nbsp;теми же условиями или выбрать другой вариант.</span></div>
+      <div class="row"><span class="t">Разбор и статистика</span><span class="d">После ответа видно, какое правило применялось. В&nbsp;статистике сохраняются результаты по&nbsp;правилам и&nbsp;история попыток. Из&nbsp;записи об&nbsp;ошибке можно открыть то&nbsp;же упражнение.</span></div>
+      <div class="row"><span class="t">Физика автомобиля</span><span class="d">Седан, хэтчбек и&nbsp;кроссовер различаются разгоном, управляемостью и&nbsp;торможением. На&nbsp;мокром асфальте меняется сцепление шин.</span></div>
     </div>
     <div class="case-actions" data-reveal>
       <a class="btn-ghost-b" href="https://github.com/realax07/pdd-game" target="_blank" rel="noopener">Репозиторий тренажёра ›</a>
